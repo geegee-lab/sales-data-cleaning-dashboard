@@ -1,0 +1,367 @@
+order_id,order_date,customer_name,product,category,quantity,unit_price,sales,payment_method,city,discount,sales_rep,gross_sales,discount_amount,net_sales,year,month,month_name,year_month,day_of_week
+SO-10001,2025-06-05,James Mbugua,Laptop,Electronics,1.0,943.46,943.46,Bank Transfer,Mombasa,0.0,Peter,943.46,0.0,943.46,2025,6,June,2025-06,Thursday
+SO-10002,2025-02-10,Daniel Kiptoo,Smartphone,Electronics,1.0,373.97,373.97,M-Pesa,Machakos,0.0,Janet,373.97,0.0,373.97,2025,2,February,2025-02,Monday
+SO-10003,2025-04-28,Brian Mwangi,Desk,Furniture,4.0,200.75,803.0,M-Pesa,Nairobi,0.0,Lucy,803.0,0.0,803.0,2025,4,April,2025-04,Monday
+SO-10004,2025-09-28,Amina Otieno,Bag,Accessories,4.0,28.94,115.76,M-Pesa,Mombasa,0.0,Brian,115.76,0.0,115.76,2025,9,September,2025-09,Sunday
+SO-10005,2025-02-27,Peter Kariuki,Printer Paper,Stationery,4.0,5.4,18.36,Bank Transfer,Nakuru,15.0,Brian,21.6,3.24,18.36,2025,2,February,2025-02,Thursday
+SO-10006,2025-01-11,Amina Otieno,Smartphone,Electronics,5.0,392.99,1670.21,Card,Thika,15.0,Janet,1964.95,294.7425,1670.2075,2025,1,January,2025-01,Saturday
+SO-10007,2025-08-05,Esther Wairimu,Desk,Furniture,5.0,223.91,1119.55,M-Pesa,Thika,0.0,Mohamed,1119.55,0.0,1119.55,2025,8,August,2025-08,Tuesday
+SO-10008,2025-12-23,Mary Njeri,Office Chair,Furniture,4.0,136.98,547.92,M-Pesa,Naivasha,0.0,Brian,547.92,0.0,547.92,2025,12,December,2025-12,Tuesday
+SO-10009,2025-05-03,Peter Kariuki,Headphones,Electronics,3.0,57.88,156.28,Bank Transfer,Nairobi,10.0,David,173.64000000000001,17.364,156.276,2025,5,May,2025-05,Saturday
+SO-10010,2025-03-21,Susan Mutua,Monitor,Electronics,6.0,153.71,922.26,M-Pesa,Unknown City,0.0,David,922.26,0.0,922.26,2025,3,March,2025-03,Friday
+SO-10011,2025-03-17,Brian Mwangi,Backpack,Accessories,5.0,31.0,131.75,Bank Transfer,Thika,15.0,Peter,155.0,23.25,131.75,2025,3,March,2025-03,Monday
+SO-10012,2025-04-24,Peter Kariuki,Lap Top,Electronics,2.0,841.89,1683.78,Cash,Thika,0.0,Anne,1683.78,0.0,1683.78,2025,4,April,2025-04,Thursday
+SO-10014,2025-12-02,John Kamau,Backpack,Accessories,4.0,30.17,102.58,M-Pesa,Nairobi,15.0,Lucy,120.68,18.102,102.578,2025,12,December,2025-12,Tuesday
+SO-10015,2025-02-24,Victor Onyango,Headphones,Unknown Category,1.0,61.44,58.37,M-Pesa,Kisumu,5.0,Peter,61.44,3.072,58.367999999999995,2025,2,February,2025-02,Monday
+SO-10016,2025-11-17,Peter Kariuki,Bottle,Accessories,1.0,9.65,9.65,Bank Transfer,Unknown City,0.0,Peter,9.65,0.0,9.65,2025,11,November,2025-11,Monday
+SO-10017,2025-04-23,Amina Otieno,Water Bottle,Accessories,5.0,11.52,54.72,M-Pesa,Eldoret,5.0,Anne,57.599999999999994,2.88,54.71999999999999,2025,4,April,2025-04,Wednesday
+SO-10018,2025-11-29,Amina Otieno,Desk,Furniture,1.0,196.81,186.97,Cash,Nakuru,5.0,Anne,196.81,9.8405,186.9695,2025,11,November,2025-11,Saturday
+SO-10019,2025-12-23,Kevin Omondi,Keyboard,Electronics,3.0,23.94,64.64,M-Pesa,Nakuru,10.0,Peter,71.82000000000001,7.182000000000001,64.638,2025,12,December,2025-12,Tuesday
+SO-10020,2025-02-14,Paul Ochieng,Ink Cartridge,Stationery,2.0,21.16,42.32,Card,Machakos,0.0,Janet,42.32,0.0,42.32,2025,2,February,2025-02,Friday
+SO-10021,2025-10-11,Lilian Adhiambo,Desk,Furniture,1.0,242.52,242.52,Card,Eldoret,0.0,Anne,242.52,0.0,242.52,2025,10,October,2025-10,Saturday
+SO-10023,2025-01-31,John Kamau,Backpack,Accessories,3.0,35.29,105.87,Card,Naivasha,0.0,Janet,105.87,0.0,105.87,2025,1,January,2025-01,Friday
+SO-10024,2025-01-31,Lilian Adhiambo,Wireless Mouse,Electronics,2.0,20.15,40.3,Cash,Nakuru,0.0,Mohamed,40.3,0.0,40.3,2025,1,January,2025-01,Friday
+SO-10025,2025-02-16,Victor Onyango,Head Phones,Electronics,4.0,48.69,175.28,Bank Transfer,Thika,10.0,Janet,194.76,19.476,175.284,2025,2,February,2025-02,Sunday
+SO-10029,2025-12-22,Brian Mwangi,Printer Paper,Stationery,3.0,7.19,21.57,Bank Transfer,Nakuru,0.0,Brian,21.57,0.0,21.57,2025,12,December,2025-12,Monday
+SO-10031,2025-06-08,Kevin Omondi,Filing Cabinet,Furniture,1.0,176.23,149.8,Cash,Kisumu,15.0,Peter,176.23,26.434499999999996,149.7955,2025,6,June,2025-06,Sunday
+SO-10032,2025-01-08,Victor Onyango,Cable,Accessories,2.0,5.52,11.04,Cash,Nakuru,0.0,David,11.04,0.0,11.04,2025,1,January,2025-01,Wednesday
+SO-10033,2025-08-03,Esther Wairimu,Monitor,Electronics,2.0,151.11,287.11,Card,Mombasa,5.0,Janet,302.22,15.111000000000002,287.10900000000004,2025,8,August,2025-08,Sunday
+SO-10022,2025-10-17,John Kamau,Keyboard,Electronics,5.0,34.86,165.58,Cash,Nairobi,5.0,Lucy,174.3,8.715000000000002,165.585,2025,10,October,2025-10,Friday
+SO-10035,2025-08-20,Naomi Wambui,Backpack,Accessories,3.0,41.27,111.43,M-Pesa,Eldoret,10.0,Brian,123.81,12.381,111.429,2025,8,August,2025-08,Wednesday
+SO-10036,2025-04-21,Susan Mutua,Smartphone,Electronics,2.0,436.68,742.36,M-Pesa,Mombasa,15.0,Janet,873.36,131.004,742.356,2025,4,April,2025-04,Monday
+SO-10037,2025-02-23,Mercy Chebet,Office Chair,Furniture,4.0,142.58,570.32,Bank Transfer,Eldoret,0.0,Lucy,570.32,0.0,570.32,2025,2,February,2025-02,Sunday
+SO-10038,2025-09-29,Mary Njeri,Laptop,Electronics,1.0,951.65,808.9,Card,Naivasha,15.0,Brian,951.65,142.7475,808.9024999999999,2025,9,September,2025-09,Monday
+SO-10040,2025-02-10,John Kamau,Notebook,Stationery,3.0,2.94,7.94,Bank Transfer,Thika,10.0,Brian,8.82,0.8820000000000001,7.938000000000001,2025,2,February,2025-02,Monday
+SO-10041,2025-03-19,Peter Kariuki,Desk,Furniture,2.0,232.65,442.04,Bank Transfer,Kisumu,5.0,Lucy,465.3,23.265,442.035,2025,3,March,2025-03,Wednesday
+SO-10042,2025-09-16,Paul Ochieng,Desk,Furniture,2.0,231.49,462.98,Cash,Naivasha,0.0,Janet,462.98,0.0,462.98,2025,9,September,2025-09,Tuesday
+SO-10043,2025-10-14,Kevin Omondi,Smartphone,Electronics,3.0,417.92,1253.76,Cash,Machakos,0.0,Mohamed,1253.76,0.0,1253.76,2025,10,October,2025-10,Tuesday
+SO-10044,2025-03-20,Samuel Maina,Bag,Accessories,4.0,39.08,140.69,M-Pesa,Nakuru,10.0,Peter,156.32,15.632,140.688,2025,3,March,2025-03,Thursday
+SO-10045,2025-01-27,Grace Wanjiku,Ink,Stationery,1.0,19.51,19.51,Cash,Nairobi,0.0,Peter,19.51,0.0,19.51,2025,1,January,2025-01,Monday
+SO-10046,2025-12-23,Unknown Customer,File Cabinet,Unknown Category,2.0,153.86,276.95,M-Pesa,Nairobi,10.0,Lucy,307.72,30.772000000000006,276.94800000000004,2025,12,December,2025-12,Tuesday
+SO-10047,2025-04-06,James Mbugua,Bag,Accessories,6.0,39.06,199.21,Card,Kisumu,15.0,Janet,234.36,35.154,199.20600000000002,2025,4,April,2025-04,Sunday
+SO-10048,2025-01-19,Brian Mwangi,Screen,Electronics,3.0,191.18,573.54,Card,Eldoret,0.0,Peter,573.54,0.0,573.54,2025,1,January,2025-01,Sunday
+SO-10049,2025-02-10,James Mbugua,Screen,Electronics,2.0,164.62,329.24,Card,Kisumu,0.0,Lucy,329.24,0.0,329.24,2025,2,February,2025-02,Monday
+SO-10050,2025-07-05,Kevin Omondi,Usb Cable,Accessories,3.0,4.27,12.81,M-Pesa,Machakos,0.0,Janet,12.809999999999999,0.0,12.809999999999999,2025,7,July,2025-07,Saturday
+SO-10051,2025-12-08,Peter Kariuki,Headphones,Electronics,3.0,51.17,130.48,Cash,Thika,15.0,Lucy,153.51,23.0265,130.4835,2025,12,December,2025-12,Monday
+SO-10052,2025-08-19,Lilian Adhiambo,Desk,Furniture,6.0,192.33,1153.98,M-Pesa,Nakuru,0.0,Brian,1153.98,0.0,1153.98,2025,8,August,2025-08,Tuesday
+SO-10053,2025-06-22,Grace Wanjiku,Monitor,Electronics,4.0,176.14,634.1,M-Pesa,Thika,10.0,Mohamed,704.56,70.456,634.1039999999999,2025,6,June,2025-06,Sunday
+SO-10054,2025-07-09,Paul Ochieng,Notebook,Stationery,8.0,3.03,24.24,Unknown,Thika,0.0,Anne,24.24,0.0,24.24,2025,7,July,2025-07,Wednesday
+SO-10056,2025-09-18,Kevin Omondi,Key Board,Electronics,6.0,28.2,152.28,Cash,Mombasa,10.0,Peter,169.2,16.919999999999998,152.28,2025,9,September,2025-09,Thursday
+SO-10031,2025-10-23,Mary Njeri,Office Chair,Furniture,5.0,106.53,479.38,Bank Transfer,Mombasa,10.0,Brian,532.65,53.265,479.385,2025,10,October,2025-10,Thursday
+SO-10058,2025-06-25,Victor Onyango,Printer Paper,Stationery,1.0,5.81,5.52,Cash,Machakos,5.0,Peter,5.81,0.2905,5.5195,2025,6,June,2025-06,Wednesday
+SO-10059,2025-06-27,John Kamau,Monitor,Electronics,1.0,178.87,169.93,M-Pesa,Kisumu,5.0,Mohamed,178.87,8.9435,169.9265,2025,6,June,2025-06,Friday
+SO-10062,2025-12-27,Peter Kariuki,Notebook,Stationery,2.0,3.04,6.08,M-Pesa,Nairobi,0.0,Brian,6.08,0.0,6.08,2025,12,December,2025-12,Saturday
+SO-10064,2025-03-04,Naomi Wambui,Office Chair,Furniture,6.0,137.98,703.7,Unknown,Nakuru,15.0,Peter,827.8799999999999,124.18199999999997,703.6979999999999,2025,3,March,2025-03,Tuesday
+SO-10065,2025-04-07,Samuel Maina,Wireless Mouse,Electronics,1.0,20.93,20.93,Bank Transfer,Mombasa,0.0,Brian,20.93,0.0,20.93,2025,4,April,2025-04,Monday
+SO-10066,2025-05-02,James Mbugua,Headphones,Electronics,6.0,57.65,345.9,Bank Transfer,Nakuru,0.0,Lucy,345.9,0.0,345.9,2025,5,May,2025-05,Friday
+SO-10067,2025-09-29,Susan Mutua,Notebook,Stationery,4.0,2.73,10.92,Cash,Kisumu,0.0,David,10.92,0.0,10.92,2025,9,September,2025-09,Monday
+SO-10068,2025-10-10,James Mbugua,Notebook,Stationery,2.0,2.45,4.9,M-Pesa,Naivasha,0.0,Lucy,4.9,0.0,4.9,2025,10,October,2025-10,Friday
+SO-10069,2025-05-12,Mercy Chebet,Water Bottle,Accessories,3.0,11.71,35.13,Unknown,Machakos,0.0,Brian,35.13,0.0,35.13,2025,5,May,2025-05,Monday
+SO-10071,2025-02-17,Brian Mwangi,Usb Cable,Accessories,3.0,5.44,16.32,Card,Naivasha,0.0,David,16.32,0.0,16.32,2025,2,February,2025-02,Monday
+SO-10072,2025-02-09,Daniel Kiptoo,Screen,Electronics,5.0,158.14,790.7,M-Pesa,Thika,0.0,David,790.6999999999999,0.0,790.6999999999999,2025,2,February,2025-02,Sunday
+SO-10073,2025-01-06,Kevin Omondi,Smartphone,Electronics,2.0,484.91,969.82,M-Pesa,Eldoret,0.0,Anne,969.82,0.0,969.82,2025,1,January,2025-01,Monday
+SO-10074,2025-09-24,Faith Achieng,Key Board,Electronics,2.0,26.56,45.15,Bank Transfer,Thika,15.0,Mohamed,53.12,7.967999999999999,45.152,2025,9,September,2025-09,Wednesday
+SO-10075,2025-04-01,Victor Onyango,A4 Paper,Stationery,2.0,5.58,11.16,Bank Transfer,Thika,0.0,Janet,11.16,0.0,11.16,2025,4,April,2025-04,Tuesday
+SO-10076,2025-08-18,Mercy Chebet,Notebook,Stationery,10.0,3.04,30.4,Bank Transfer,Thika,0.0,Brian,30.4,0.0,30.4,2025,8,August,2025-08,Monday
+SO-10077,2025-07-11,Victor Onyango,Keyboard,Electronics,1.0,34.34,34.34,Card,Nairobi,0.0,Mohamed,34.34,0.0,34.34,2025,7,July,2025-07,Friday
+SO-10078,2025-09-22,Esther Wairimu,Wireless Mouse,Electronics,3.0,17.19,48.99,Bank Transfer,Eldoret,5.0,Lucy,51.57000000000001,2.5785000000000005,48.99150000000001,2025,9,September,2025-09,Monday
+SO-10079,2025-11-09,Paul Ochieng,Bag,Accessories,3.0,33.05,94.19,Bank Transfer,Kisumu,5.0,Peter,99.14999999999999,4.9575,94.1925,2025,11,November,2025-11,Sunday
+SO-10080,2025-06-09,Lilian Adhiambo,Desk,Furniture,5.0,242.43,1212.15,Cash,Nakuru,0.0,Peter,1212.15,0.0,1212.15,2025,6,June,2025-06,Monday
+SO-10081,2025-01-12,Paul Ochieng,Notebook,Stationery,1.0,2.81,2.39,M-Pesa,Machakos,15.0,Peter,2.81,0.4215,2.3885,2025,1,January,2025-01,Sunday
+SO-10082,2025-03-11,Naomi Wambui,Ink Cartridge,Stationery,5.0,23.78,118.9,Card,Machakos,0.0,Anne,118.9,0.0,118.9,2025,3,March,2025-03,Tuesday
+SO-10083,2025-02-02,John Kamau,Headphones,Electronics,1.0,63.52,60.34,Bank Transfer,Unknown City,5.0,David,63.52,3.176,60.344,2025,2,February,2025-02,Sunday
+SO-10085,2025-11-25,Samuel Maina,Usb Cable,Accessories,1.0,3.98,3.58,Cash,Naivasha,10.0,Anne,3.98,0.398,3.582,2025,11,November,2025-11,Tuesday
+SO-10086,2025-09-23,Peter Kariuki,Office Chair,Furniture,2.0,138.63,277.26,Card,Kisumu,0.0,Anne,277.26,0.0,277.26,2025,9,September,2025-09,Tuesday
+SO-10087,2025-07-23,Esther Wairimu,Filing Cabinet,Furniture,1.0,179.76,170.77,Bank Transfer,Nakuru,5.0,Anne,179.76,8.988,170.772,2025,7,July,2025-07,Wednesday
+SO-10088,2025-03-03,Mary Njeri,Monitor,Electronics,2.0,182.91,329.24,M-Pesa,Eldoret,10.0,Peter,365.82,36.582,329.238,2025,3,March,2025-03,Monday
+SO-10090,2025-08-22,Peter Kariuki,Smartphone,Electronics,12.0,490.72,5005.34,Unknown,Eldoret,15.0,David,5888.64,883.296,5005.344,2025,8,August,2025-08,Friday
+SO-10091,2025-02-17,James Mbugua,Wireless Mouse,Electronics,3.0,20.11,60.33,Bank Transfer,Eldoret,0.0,David,60.33,0.0,60.33,2025,2,February,2025-02,Monday
+SO-10092,2025-03-26,James Mbugua,Wireless Mouse,Electronics,5.0,20.94,99.46,Card,Kisumu,5.0,Brian,104.7,5.235,99.465,2025,3,March,2025-03,Wednesday
+SO-10093,2025-03-04,John Kamau,Usb Cable,Accessories,3.0,3.86,11.0,Bank Transfer,Mombasa,5.0,Lucy,11.58,0.5790000000000001,11.001,2025,3,March,2025-03,Tuesday
+SO-10094,2025-12-16,Mary Njeri,Lap Top,Electronics,3.0,885.37,2523.3,Cash,Eldoret,5.0,Mohamed,2656.11,132.80550000000002,2523.3045,2025,12,December,2025-12,Tuesday
+SO-10095,2025-04-23,Brian Mwangi,Office Desk,Furniture,1.0,223.33,189.83,Bank Transfer,Nakuru,15.0,Anne,223.33,33.4995,189.83050000000003,2025,4,April,2025-04,Wednesday
+SO-10097,2025-06-22,Paul Ochieng,Backpack,Accessories,10.0,31.94,287.46,Card,Naivasha,10.0,Brian,319.40000000000003,31.940000000000005,287.46000000000004,2025,6,June,2025-06,Sunday
+SO-10098,2025-03-14,Susan Mutua,File Cabinet,Furniture,3.0,137.72,392.5,Card,Thika,5.0,Brian,413.15999999999997,20.658,392.50199999999995,2025,3,March,2025-03,Friday
+SO-10099,2025-11-30,Amina Otieno,Usb Cable,Accessories,1.0,5.44,4.9,Cash,Kisumu,10.0,Mohamed,5.44,0.544,4.896000000000001,2025,11,November,2025-11,Sunday
+SO-10100,2025-07-21,Brian Mwangi,Smartphone,Electronics,3.0,406.02,1218.06,Cash,Eldoret,0.0,Lucy,1218.06,0.0,1218.06,2025,7,July,2025-07,Monday
+SO-10101,2025-01-02,Grace Wanjiku,Office Chair,Furniture,1.0,142.17,127.95,M-Pesa,Naivasha,10.0,Lucy,142.17,14.216999999999999,127.95299999999999,2025,1,January,2025-01,Thursday
+SO-10102,2025-03-06,Paul Ochieng,Keyboard,Electronics,2.0,30.03,60.06,Cash,Naivasha,0.0,Anne,60.06,0.0,60.06,2025,3,March,2025-03,Thursday
+SO-10103,2025-07-30,Samuel Maina,Cabinet,Furniture,4.0,163.3,555.22,Bank Transfer,Nakuru,15.0,David,653.2,97.98,555.22,2025,7,July,2025-07,Wednesday
+SO-10104,2025-05-18,Paul Ochieng,A4 Paper,Stationery,6.0,5.85,35.1,M-Pesa,Eldoret,0.0,Lucy,35.099999999999994,0.0,35.099999999999994,2025,5,May,2025-05,Sunday
+SO-10105,2025-07-10,Mercy Chebet,Laptop,Electronics,4.0,777.89,3111.56,Bank Transfer,Nairobi,0.0,Anne,3111.56,0.0,3111.56,2025,7,July,2025-07,Thursday
+SO-10106,2025-08-05,John Kamau,Office Chair,Furniture,1.0,114.96,103.46,Bank Transfer,Nakuru,10.0,Peter,114.96,11.496,103.464,2025,8,August,2025-08,Tuesday
+SO-10107,2025-12-15,Peter Kariuki,Notebook,Stationery,4.0,2.35,9.4,Cash,Machakos,0.0,David,9.4,0.0,9.4,2025,12,December,2025-12,Monday
+SO-10108,2025-04-24,Esther Wairimu,Headphones,Electronics,5.0,67.52,337.6,Card,Mombasa,0.0,Lucy,337.59999999999997,0.0,337.59999999999997,2025,4,April,2025-04,Thursday
+SO-10109,2025-09-07,Naomi Wambui,Wireless Mouse,Electronics,3.0,16.68,50.04,Bank Transfer,Unknown City,0.0,Janet,50.04,0.0,50.04,2025,9,September,2025-09,Sunday
+SO-10110,2025-09-15,Brian Mwangi,Smartphone,Electronics,2.0,508.43,1016.86,Unknown,Machakos,0.0,Lucy,1016.86,0.0,1016.86,2025,9,September,2025-09,Monday
+SO-10115,2025-06-01,Mercy Chebet,Backpack,Unknown Category,3.0,31.93,95.79,Cash,Nairobi,0.0,Brian,95.78999999999999,0.0,95.78999999999999,2025,6,June,2025-06,Sunday
+SO-10116,2025-11-23,Naomi Wambui,Backpack,Accessories,1.0,35.33,35.33,Card,Eldoret,0.0,Peter,35.33,0.0,35.33,2025,11,November,2025-11,Sunday
+SO-10117,2025-09-11,Esther Wairimu,Smartphone,Electronics,4.0,377.7,1435.26,Bank Transfer,Thika,5.0,David,1510.8,75.54,1435.26,2025,9,September,2025-09,Thursday
+SO-10118,2025-02-23,Susan Mutua,Ink Cartridge,Stationery,4.0,22.69,77.15,M-Pesa,Kisumu,15.0,Janet,90.76,13.614,77.146,2025,2,February,2025-02,Sunday
+SO-10120,2025-11-12,Lilian Adhiambo,Printer Paper,Stationery,4.0,6.99,25.16,Card,Eldoret,10.0,Janet,27.96,2.7960000000000003,25.164,2025,11,November,2025-11,Wednesday
+SO-10121,2025-06-04,Brian Mwangi,Wireless Mouse,Electronics,2.0,16.86,33.72,Bank Transfer,Machakos,0.0,David,33.72,0.0,33.72,2025,6,June,2025-06,Wednesday
+SO-10123,2025-01-06,Grace Wanjiku,Printer Paper,Stationery,1.0,6.12,6.12,Unknown,Eldoret,0.0,Brian,6.12,0.0,6.12,2025,1,January,2025-01,Monday
+SO-10124,2025-07-28,Unknown Customer,Cabinet,Furniture,3.0,127.46,382.38,Unknown,Kisumu,0.0,Peter,382.38,0.0,382.38,2025,7,July,2025-07,Monday
+SO-10127,2025-05-24,Naomi Wambui,Backpack,Unknown Category,1.0,34.41,34.41,Card,Naivasha,0.0,Anne,34.41,0.0,34.41,2025,5,May,2025-05,Saturday
+SO-10128,2025-11-11,Mary Njeri,Headphones,Electronics,4.0,57.48,218.42,Card,Eldoret,5.0,Janet,229.92,11.496,218.42399999999998,2025,11,November,2025-11,Tuesday
+SO-10130,2025-12-12,Naomi Wambui,Smartphone,Unknown Category,1.0,363.58,363.58,Bank Transfer,Nakuru,0.0,Peter,363.58,0.0,363.58,2025,12,December,2025-12,Friday
+SO-10131,2025-03-15,Naomi Wambui,Notebook,Stationery,3.0,2.14,5.46,Bank Transfer,Mombasa,15.0,Peter,6.42,0.963,5.457,2025,3,March,2025-03,Saturday
+SO-10132,2025-09-25,James Mbugua,Head Phones,Electronics,2.0,59.42,118.84,Cash,Nairobi,0.0,David,118.84,0.0,118.84,2025,9,September,2025-09,Thursday
+SO-10133,2025-03-21,James Mbugua,Desk,Furniture,4.0,209.6,754.56,Bank Transfer,Kisumu,10.0,Brian,838.4,83.84,754.56,2025,3,March,2025-03,Friday
+SO-10134,2025-07-19,Mercy Chebet,Laptop,Electronics,1.0,931.25,931.25,M-Pesa,Machakos,0.0,Janet,931.25,0.0,931.25,2025,7,July,2025-07,Saturday
+SO-10135,2025-05-03,Peter Kariuki,Laptop,Electronics,3.0,819.23,2457.69,Unknown,Kisumu,0.0,Mohamed,2457.69,0.0,2457.69,2025,5,May,2025-05,Saturday
+SO-10136,2025-10-22,Lilian Adhiambo,Office Chair,Furniture,4.0,109.61,416.52,Bank Transfer,Nakuru,5.0,Anne,438.44,21.922,416.518,2025,10,October,2025-10,Wednesday
+SO-10137,2025-04-22,Victor Onyango,Desk,Furniture,1.0,248.75,248.75,Bank Transfer,Nairobi,0.0,Brian,248.75,0.0,248.75,2025,4,April,2025-04,Tuesday
+SO-10140,2025-09-01,Daniel Kiptoo,Ink,Stationery,2.0,23.78,47.56,Cash,Nakuru,0.0,Mohamed,47.56,0.0,47.56,2025,9,September,2025-09,Monday
+SO-10141,2025-10-02,Naomi Wambui,Notebook,Stationery,2.0,3.09,5.87,Cash,Mombasa,5.0,Lucy,6.18,0.309,5.8709999999999996,2025,10,October,2025-10,Thursday
+SO-10142,2025-11-13,Daniel Kiptoo,Smartphone,Electronics,1.0,501.54,426.31,Cash,Thika,15.0,Janet,501.54,75.231,426.309,2025,11,November,2025-11,Thursday
+SO-10143,2025-04-10,Daniel Kiptoo,Desk,Furniture,3.0,223.45,636.83,M-Pesa,Thika,5.0,Janet,670.3499999999999,33.5175,636.8324999999999,2025,4,April,2025-04,Thursday
+SO-10144,2025-02-10,Samuel Maina,Keyboard,Electronics,5.0,27.04,135.2,Cash,Nairobi,0.0,Lucy,135.2,0.0,135.2,2025,2,February,2025-02,Monday
+SO-10145,2025-10-09,Mercy Chebet,Wireless Mouse,Electronics,5.0,16.25,81.25,Bank Transfer,Nakuru,0.0,Anne,81.25,0.0,81.25,2025,10,October,2025-10,Thursday
+SO-10147,2025-01-31,Grace Wanjiku,Desk,Furniture,4.0,236.4,945.6,Cash,Eldoret,0.0,Peter,945.6,0.0,945.6,2025,1,January,2025-01,Friday
+SO-10148,2025-06-01,Naomi Wambui,Mouse,Electronics,2.0,22.88,45.76,Cash,Nairobi,0.0,Anne,45.76,0.0,45.76,2025,6,June,2025-06,Sunday
+SO-10149,2025-12-03,Faith Achieng,Bag,Accessories,8.0,35.27,282.16,M-Pesa,Nairobi,0.0,Anne,282.16,0.0,282.16,2025,12,December,2025-12,Wednesday
+SO-10150,2025-04-09,Mary Njeri,Notebook,Stationery,3.0,2.23,6.36,M-Pesa,Eldoret,5.0,Janet,6.6899999999999995,0.3345,6.355499999999999,2025,4,April,2025-04,Wednesday
+SO-10151,2025-07-12,Paul Ochieng,Water Bottle,Accessories,3.0,9.22,27.66,M-Pesa,Nairobi,0.0,Brian,27.660000000000004,0.0,27.660000000000004,2025,7,July,2025-07,Saturday
+SO-10152,2025-10-20,Brian Mwangi,Office Chair,Furniture,4.0,111.57,401.65,Bank Transfer,Kisumu,10.0,Janet,446.28,44.628,401.652,2025,10,October,2025-10,Monday
+SO-10153,2025-10-04,John Kamau,Laptop,Electronics,4.0,989.87,3959.48,Bank Transfer,Mombasa,0.0,David,3959.48,0.0,3959.48,2025,10,October,2025-10,Saturday
+SO-10155,2025-01-08,Paul Ochieng,Wireless Mouse,Electronics,3.0,23.07,69.21,Bank Transfer,Nairobi,0.0,Janet,69.21000000000001,0.0,69.21000000000001,2025,1,January,2025-01,Wednesday
+SO-10156,2025-01-10,John Kamau,Ink Cartridge,Stationery,3.0,27.21,73.47,M-Pesa,Nakuru,10.0,Mohamed,81.63,8.163,73.467,2025,1,January,2025-01,Friday
+SO-10157,2025-10-12,Esther Wairimu,Ink Cartridge,Stationery,3.0,20.04,57.11,Bank Transfer,Machakos,5.0,David,60.12,3.0060000000000002,57.114,2025,10,October,2025-10,Sunday
+SO-10158,2025-02-04,Mary Njeri,Wireless Mouse,Electronics,6.0,22.63,135.78,Card,Naivasha,0.0,Anne,135.78,0.0,135.78,2025,2,February,2025-02,Tuesday
+SO-10160,2025-09-24,Brian Mwangi,Headphones,Electronics,1.0,50.93,45.84,Cash,Thika,10.0,Janet,50.93,5.093,45.837,2025,9,September,2025-09,Wednesday
+SO-10161,2025-01-13,John Kamau,Desk,Furniture,4.0,237.82,808.59,Cash,Eldoret,15.0,David,951.28,142.69199999999998,808.588,2025,1,January,2025-01,Monday
+SO-10163,2025-11-05,Grace Wanjiku,Laptop,Electronics,4.0,877.31,2982.85,M-Pesa,Machakos,15.0,Lucy,3509.24,526.386,2982.854,2025,11,November,2025-11,Wednesday
+SO-10164,2025-02-25,Grace Wanjiku,Backpack,Accessories,2.0,42.43,84.86,Bank Transfer,Unknown City,0.0,Janet,84.86,0.0,84.86,2025,2,February,2025-02,Tuesday
+SO-10166,2025-09-24,Lilian Adhiambo,Filing Cabinet,Furniture,6.0,125.06,750.36,Bank Transfer,Nairobi,0.0,Lucy,750.36,0.0,750.36,2025,9,September,2025-09,Wednesday
+SO-10167,2025-03-31,John Kamau,Water Bottle,Accessories,3.0,10.86,29.32,Bank Transfer,Eldoret,10.0,Anne,32.58,3.258,29.322,2025,3,March,2025-03,Monday
+SO-10168,2025-08-28,Unknown Customer,Smartphone,Electronics,1.0,469.75,469.75,Card,Nakuru,0.0,Mohamed,469.75,0.0,469.75,2025,8,August,2025-08,Thursday
+SO-10169,2025-12-12,Esther Wairimu,Lap Top,Electronics,4.0,789.87,2685.56,Bank Transfer,Thika,15.0,David,3159.48,473.92199999999997,2685.558,2025,12,December,2025-12,Friday
+SO-10170,2025-05-13,Victor Onyango,Filing Cabinet,Furniture,1.0,139.62,139.62,Card,Thika,0.0,Lucy,139.62,0.0,139.62,2025,5,May,2025-05,Tuesday
+SO-10171,2025-08-09,Victor Onyango,Ink Cartridge,Stationery,3.0,23.58,70.74,M-Pesa,Nairobi,0.0,Janet,70.74,0.0,70.74,2025,8,August,2025-08,Saturday
+SO-10111,2025-07-21,Paul Ochieng,Monitor,Electronics,2.0,199.84,339.73,Cash,Thika,15.0,David,399.68,59.952,339.728,2025,7,July,2025-07,Monday
+SO-10174,2025-07-16,Amina Otieno,Printer Ink,Stationery,2.0,23.7,42.66,Bank Transfer,Machakos,10.0,Janet,47.4,4.74,42.66,2025,7,July,2025-07,Wednesday
+SO-10175,2025-10-24,James Mbugua,Headphones,Electronics,4.0,53.11,212.44,Cash,Naivasha,0.0,Janet,212.44,0.0,212.44,2025,10,October,2025-10,Friday
+SO-10176,2025-09-16,Kevin Omondi,Smartphone,Electronics,3.0,419.12,1257.36,Cash,Naivasha,0.0,Lucy,1257.3600000000001,0.0,1257.3600000000001,2025,9,September,2025-09,Tuesday
+SO-10177,2025-04-18,Naomi Wambui,Printer Paper,Stationery,3.0,5.66,15.28,Card,Nairobi,10.0,Lucy,16.98,1.6980000000000002,15.282,2025,4,April,2025-04,Friday
+SO-10179,2025-02-14,Naomi Wambui,Smartphone,Electronics,2.0,512.01,1024.02,Card,Nairobi,0.0,David,1024.02,0.0,1024.02,2025,2,February,2025-02,Friday
+SO-10181,2025-03-04,Susan Mutua,Note Book,Stationery,1.0,2.58,2.19,M-Pesa,Machakos,15.0,Anne,2.58,0.387,2.193,2025,3,March,2025-03,Tuesday
+SO-10182,2025-09-08,Peter Kariuki,Backpack,Accessories,1.0,34.41,34.41,Cash,Mombasa,0.0,Anne,34.41,0.0,34.41,2025,9,September,2025-09,Monday
+SO-10183,2025-11-20,Grace Wanjiku,Laptop,Electronics,1.0,996.01,896.41,Bank Transfer,Kisumu,10.0,Mohamed,996.01,99.601,896.409,2025,11,November,2025-11,Thursday
+SO-10186,2025-01-04,Grace Wanjiku,Laptop,Electronics,2.0,759.95,1443.91,Card,Naivasha,5.0,David,1519.9,75.995,1443.9050000000002,2025,1,January,2025-01,Saturday
+SO-10187,2025-03-07,Kevin Omondi,Keyboard,Electronics,1.0,34.47,32.75,M-Pesa,Unknown City,5.0,Mohamed,34.47,1.7235,32.7465,2025,3,March,2025-03,Friday
+SO-10117,2025-12-27,Naomi Wambui,Printer Paper,Stationery,6.0,5.75,34.5,M-Pesa,Nairobi,0.0,Mohamed,34.5,0.0,34.5,2025,12,December,2025-12,Saturday
+SO-10190,2025-12-30,James Mbugua,Smartphone,Electronics,8.0,416.26,3163.58,Bank Transfer,Machakos,5.0,Janet,3330.08,166.50400000000002,3163.576,2025,12,December,2025-12,Tuesday
+SO-10192,2025-07-30,Susan Mutua,Headphones,Electronics,2.0,64.11,128.22,Cash,Nakuru,0.0,Janet,128.22,0.0,128.22,2025,7,July,2025-07,Wednesday
+SO-10193,2025-06-12,Mary Njeri,Smartphone,Electronics,1.0,377.41,377.41,Unknown,Machakos,0.0,Mohamed,377.41,0.0,377.41,2025,6,June,2025-06,Thursday
+SO-10194,2025-10-17,Mercy Chebet,Backpack,Accessories,2.0,29.65,56.33,M-Pesa,Mombasa,5.0,Brian,59.3,2.965,56.334999999999994,2025,10,October,2025-10,Friday
+SO-10195,2025-07-23,Daniel Kiptoo,Headphones,Electronics,6.0,68.59,370.39,Cash,Nakuru,10.0,Brian,411.54,41.154,370.386,2025,7,July,2025-07,Wednesday
+SO-10196,2025-01-08,Kevin Omondi,Notebook,Stationery,5.0,2.86,12.16,Card,Machakos,15.0,Mohamed,14.299999999999999,2.1449999999999996,12.155,2025,1,January,2025-01,Wednesday
+SO-10198,2025-05-19,Unknown Customer,Desk,Furniture,2.0,197.07,394.14,Cash,Nairobi,0.0,Mohamed,394.14,0.0,394.14,2025,5,May,2025-05,Monday
+SO-10199,2025-09-25,Kevin Omondi,Printer Paper,Stationery,1.0,6.98,6.98,Bank Transfer,Naivasha,0.0,Mohamed,6.98,0.0,6.98,2025,9,September,2025-09,Thursday
+SO-10200,2025-05-11,Victor Onyango,Usb Cable,Accessories,8.0,5.14,37.01,Unknown,Mombasa,10.0,Janet,41.12,4.112,37.007999999999996,2025,5,May,2025-05,Sunday
+SO-10201,2025-07-01,Esther Wairimu,Smartphone,Electronics,1.0,363.82,363.82,Card,Thika,0.0,Janet,363.82,0.0,363.82,2025,7,July,2025-07,Tuesday
+SO-10111,2025-07-22,Kevin Omondi,Printer Paper,Stationery,8.0,5.91,40.19,Card,Thika,15.0,Lucy,47.28,7.092,40.188,2025,7,July,2025-07,Tuesday
+SO-10203,2025-03-04,Unknown Customer,Printer Paper,Stationery,1.0,5.83,5.25,M-Pesa,Eldoret,10.0,Anne,5.83,0.5830000000000001,5.247,2025,3,March,2025-03,Tuesday
+SO-10204,2025-08-19,Unknown Customer,Smartphone,Electronics,4.0,438.89,1580.0,Card,Naivasha,10.0,Mohamed,1755.56,175.556,1580.004,2025,8,August,2025-08,Tuesday
+SO-10012,2025-06-28,Susan Mutua,Wireless Mouse,Electronics,1.0,16.35,15.53,M-Pesa,Naivasha,5.0,Brian,16.35,0.8175000000000001,15.5325,2025,6,June,2025-06,Saturday
+SO-10206,2025-06-15,Victor Onyango,Bag,Accessories,2.0,35.66,71.32,M-Pesa,Kisumu,0.0,Brian,71.32,0.0,71.32,2025,6,June,2025-06,Sunday
+SO-10207,2025-09-01,Naomi Wambui,Usb Cable,Accessories,2.0,5.03,9.56,M-Pesa,Machakos,5.0,Anne,10.06,0.503,9.557,2025,9,September,2025-09,Monday
+SO-10208,2025-03-19,Brian Mwangi,Wireless Mouse,Electronics,1.0,16.83,16.83,Card,Nairobi,0.0,Peter,16.83,0.0,16.83,2025,3,March,2025-03,Wednesday
+SO-10209,2025-09-06,Susan Mutua,Headphones,Electronics,2.0,62.68,125.36,Card,Mombasa,0.0,Peter,125.36,0.0,125.36,2025,9,September,2025-09,Saturday
+SO-10210,2025-05-08,Peter Kariuki,Monitor,Electronics,2.0,179.7,305.49,Unknown,Nairobi,15.0,Mohamed,359.4,53.91,305.49,2025,5,May,2025-05,Thursday
+SO-10211,2025-01-10,Esther Wairimu,Filing Cabinet,Furniture,4.0,148.7,594.8,Bank Transfer,Eldoret,0.0,Brian,594.8,0.0,594.8,2025,1,January,2025-01,Friday
+SO-10212,2025-06-17,Naomi Wambui,Monitor,Electronics,2.0,146.1,248.37,M-Pesa,Mombasa,15.0,Mohamed,292.2,43.83,248.37,2025,6,June,2025-06,Tuesday
+SO-10213,2025-07-13,Lilian Adhiambo,Mouse,Electronics,1.0,18.9,16.06,M-Pesa,Machakos,15.0,Peter,18.9,2.8349999999999995,16.064999999999998,2025,7,July,2025-07,Sunday
+SO-10214,2025-03-08,Peter Kariuki,Printer Paper,Stationery,1.0,5.7,5.7,Card,Naivasha,0.0,David,5.7,0.0,5.7,2025,3,March,2025-03,Saturday
+SO-10216,2025-12-08,Kevin Omondi,Water Bottle,Accessories,1.0,8.7,8.7,Cash,Mombasa,0.0,Peter,8.7,0.0,8.7,2025,12,December,2025-12,Monday
+SO-10217,2025-12-06,Amina Otieno,Office Chair,Furniture,4.0,129.09,516.36,M-Pesa,Nakuru,0.0,Brian,516.36,0.0,516.36,2025,12,December,2025-12,Saturday
+SO-10218,2025-08-03,Peter Kariuki,Monitor,Unknown Category,1.0,147.39,140.02,M-Pesa,Nakuru,5.0,Janet,147.39,7.3694999999999995,140.0205,2025,8,August,2025-08,Sunday
+SO-10219,2025-09-20,Mercy Chebet,Smartphone,Electronics,2.0,443.24,886.48,M-Pesa,Machakos,0.0,David,886.48,0.0,886.48,2025,9,September,2025-09,Saturday
+SO-10220,2025-02-09,Esther Wairimu,Laptop,Electronics,2.0,947.44,1894.88,M-Pesa,Nakuru,0.0,Brian,1894.88,0.0,1894.88,2025,2,February,2025-02,Sunday
+SO-10222,2025-08-26,Mary Njeri,Smartphone,Electronics,1.0,496.35,471.53,Bank Transfer,Nakuru,5.0,Brian,496.35,24.817500000000003,471.5325,2025,8,August,2025-08,Tuesday
+SO-10223,2025-04-29,Susan Mutua,Printer Ink,Stationery,1.0,22.54,22.54,Bank Transfer,Thika,0.0,Lucy,22.54,0.0,22.54,2025,4,April,2025-04,Tuesday
+SO-10224,2025-08-30,Grace Wanjiku,Monitor,Electronics,1.0,149.4,149.4,Unknown,Nairobi,0.0,David,149.4,0.0,149.4,2025,8,August,2025-08,Saturday
+SO-10225,2025-01-24,Victor Onyango,Usb Cable,Accessories,8.0,5.58,37.94,Card,Kisumu,15.0,Janet,44.64,6.696,37.944,2025,1,January,2025-01,Friday
+SO-10226,2025-03-12,Esther Wairimu,Desk,Unknown Category,5.0,200.85,903.82,Card,Thika,10.0,Anne,1004.25,100.42500000000001,903.825,2025,3,March,2025-03,Wednesday
+SO-10227,2025-02-05,Mary Njeri,Monitor,Electronics,8.0,198.72,1430.78,Card,Nairobi,10.0,Lucy,1589.76,158.976,1430.784,2025,2,February,2025-02,Wednesday
+SO-10228,2025-11-13,Naomi Wambui,Water Bottle,Accessories,2.0,11.84,21.31,M-Pesa,Nakuru,10.0,Mohamed,23.68,2.368,21.312,2025,11,November,2025-11,Thursday
+SO-10229,2025-11-30,Amina Otieno,Smartphone,Electronics,3.0,457.05,1371.15,Card,Kisumu,0.0,Lucy,1371.15,0.0,1371.15,2025,11,November,2025-11,Sunday
+SO-10230,2025-03-08,Victor Onyango,Lap Top,Electronics,2.0,1039.05,2078.1,Bank Transfer,Kisumu,0.0,Mohamed,2078.1,0.0,2078.1,2025,3,March,2025-03,Saturday
+SO-10231,2025-02-26,James Mbugua,Printer Ink,Stationery,3.0,19.13,57.39,Card,Nakuru,0.0,Janet,57.39,0.0,57.39,2025,2,February,2025-02,Wednesday
+SO-10232,2025-11-22,Kevin Omondi,Wireless  Mouse,Electronics,2.0,22.81,41.06,M-Pesa,Naivasha,10.0,Brian,45.62,4.562,41.058,2025,11,November,2025-11,Saturday
+SO-10233,2025-03-03,John Kamau,Water Bottle,Accessories,5.0,11.35,56.75,Card,Mombasa,0.0,Anne,56.75,0.0,56.75,2025,3,March,2025-03,Monday
+SO-10234,2025-01-31,Brian Mwangi,Headphones,Electronics,2.0,52.02,104.04,Cash,Thika,0.0,Janet,104.04,0.0,104.04,2025,1,January,2025-01,Friday
+SO-10235,2025-06-05,Naomi Wambui,Headphones,Electronics,1.0,58.96,58.96,Unknown,Machakos,0.0,Mohamed,58.96,0.0,58.96,2025,6,June,2025-06,Thursday
+SO-10236,2025-05-25,Brian Mwangi,Ink Cartridge,Stationery,3.0,27.13,69.18,Card,Naivasha,15.0,Brian,81.39,12.208499999999999,69.1815,2025,5,May,2025-05,Sunday
+SO-10237,2025-07-31,Esther Wairimu,Headphones,Electronics,1.0,54.52,54.52,M-Pesa,Kisumu,0.0,Janet,54.52,0.0,54.52,2025,7,July,2025-07,Thursday
+SO-10239,2025-04-09,James Mbugua,Monitor,Electronics,2.0,156.67,313.34,Cash,Thika,0.0,David,313.34,0.0,313.34,2025,4,April,2025-04,Wednesday
+SO-10240,2025-04-26,John Kamau,Usb Cable,Accessories,3.0,4.43,11.96,M-Pesa,Mombasa,10.0,Anne,13.29,1.329,11.960999999999999,2025,4,April,2025-04,Saturday
+SO-10241,2025-03-07,Peter Kariuki,Monitor,Electronics,1.0,162.31,162.31,M-Pesa,Nairobi,0.0,Anne,162.31,0.0,162.31,2025,3,March,2025-03,Friday
+SO-10242,2025-10-21,Esther Wairimu,Usb Cable,Accessories,1.0,5.0,4.5,M-Pesa,Mombasa,10.0,Anne,5.0,0.5,4.5,2025,10,October,2025-10,Tuesday
+SO-10244,2025-02-28,Lilian Adhiambo,Laptop,Electronics,2.0,1010.66,2021.32,Cash,Kisumu,0.0,David,2021.32,0.0,2021.32,2025,2,February,2025-02,Friday
+SO-10245,2025-12-31,Kevin Omondi,Bag,Accessories,3.0,37.28,95.06,M-Pesa,Mombasa,15.0,Lucy,111.84,16.776,95.06400000000001,2025,12,December,2025-12,Wednesday
+SO-10246,2025-09-13,Daniel Kiptoo,Water Bottle,Accessories,3.0,8.86,26.58,Card,Mombasa,0.0,Brian,26.58,0.0,26.58,2025,9,September,2025-09,Saturday
+SO-10247,2025-08-19,Mercy Chebet,Desk,Furniture,3.0,221.57,598.24,Card,Nakuru,10.0,Peter,664.71,66.471,598.239,2025,8,August,2025-08,Tuesday
+SO-10248,2025-06-03,Esther Wairimu,Office Chair,Furniture,4.0,108.22,367.95,Cash,Kisumu,15.0,Peter,432.88,64.932,367.948,2025,6,June,2025-06,Tuesday
+SO-10251,2025-03-23,John Kamau,Printer Ink,Stationery,1.0,23.33,23.33,Bank Transfer,Nakuru,0.0,Brian,23.33,0.0,23.33,2025,3,March,2025-03,Sunday
+SO-10252,2025-12-24,Brian Mwangi,Filing Cabinet,Furniture,2.0,135.85,271.7,Card,Nairobi,0.0,Lucy,271.7,0.0,271.7,2025,12,December,2025-12,Wednesday
+SO-10254,2025-12-23,Naomi Wambui,Keyboard,Electronics,2.0,26.06,52.12,Cash,Kisumu,0.0,Mohamed,52.12,0.0,52.12,2025,12,December,2025-12,Tuesday
+SO-10257,2025-08-16,Brian Mwangi,Monitor,Electronics,1.0,170.52,170.52,M-Pesa,Nairobi,0.0,David,170.52,0.0,170.52,2025,8,August,2025-08,Saturday
+SO-10258,2025-09-10,Paul Ochieng,Wireless  Mouse,Electronics,1.0,17.74,16.85,Bank Transfer,Unknown City,5.0,Mohamed,17.74,0.887,16.852999999999998,2025,9,September,2025-09,Wednesday
+SO-10260,2025-09-18,Brian Mwangi,Usb Cable,Accessories,1.0,5.08,4.83,Cash,Mombasa,5.0,Anne,5.08,0.254,4.8260000000000005,2025,9,September,2025-09,Thursday
+SO-10261,2025-08-07,James Mbugua,Notebook,Stationery,6.0,2.9,14.79,Cash,Thika,15.0,David,17.4,2.61,14.79,2025,8,August,2025-08,Thursday
+SO-10262,2025-04-04,John Kamau,Keyboard,Unknown Category,1.0,28.38,28.38,M-Pesa,Machakos,0.0,Mohamed,28.38,0.0,28.38,2025,4,April,2025-04,Friday
+SO-10022,2025-09-25,Faith Achieng,Smartphone,Electronics,2.0,515.09,1030.18,Bank Transfer,Mombasa,0.0,Janet,1030.18,0.0,1030.18,2025,9,September,2025-09,Thursday
+SO-10264,2025-12-18,Amina Otieno,Printer Paper,Stationery,2.0,6.17,12.34,Bank Transfer,Mombasa,0.0,Peter,12.34,0.0,12.34,2025,12,December,2025-12,Thursday
+SO-10265,2025-01-17,Victor Onyango,Ink Cartridge,Stationery,8.0,20.2,137.36,Bank Transfer,Machakos,15.0,Brian,161.6,24.24,137.35999999999999,2025,1,January,2025-01,Friday
+SO-10266,2025-04-25,Naomi Wambui,Usb Cable,Accessories,4.0,4.25,17.0,Cash,Eldoret,0.0,David,17.0,0.0,17.0,2025,4,April,2025-04,Friday
+SO-10267,2025-12-14,John Kamau,Desk,Unknown Category,5.0,196.89,836.78,M-Pesa,Mombasa,15.0,David,984.4499999999999,147.6675,836.7824999999999,2025,12,December,2025-12,Sunday
+SO-10268,2025-06-20,John Kamau,Notebook,Unknown Category,6.0,3.11,18.66,Card,Nakuru,0.0,Anne,18.66,0.0,18.66,2025,6,June,2025-06,Friday
+SO-10269,2025-12-30,Kevin Omondi,Backpack,Accessories,5.0,40.54,202.7,Card,Kisumu,0.0,Brian,202.7,0.0,202.7,2025,12,December,2025-12,Tuesday
+SO-10270,2025-05-06,Peter Kariuki,Screen,Electronics,4.0,191.35,688.86,M-Pesa,Naivasha,10.0,Anne,765.4,76.54,688.86,2025,5,May,2025-05,Tuesday
+SO-10271,2025-06-02,James Mbugua,Printer Paper,Stationery,3.0,6.35,19.05,M-Pesa,Nairobi,0.0,David,19.049999999999997,0.0,19.049999999999997,2025,6,June,2025-06,Monday
+SO-10272,2025-02-13,James Mbugua,Office Chair,Furniture,1.0,122.32,122.32,M-Pesa,Nakuru,0.0,David,122.32,0.0,122.32,2025,2,February,2025-02,Thursday
+SO-10273,2025-03-07,Faith Achieng,Desk,Furniture,2.0,184.43,350.42,Card,Eldoret,5.0,David,368.86,18.443,350.41700000000003,2025,3,March,2025-03,Friday
+SO-10274,2025-07-28,Susan Mutua,Smartphone,Electronics,1.0,488.5,488.5,Card,Naivasha,0.0,Lucy,488.5,0.0,488.5,2025,7,July,2025-07,Monday
+SO-10275,2025-10-10,Samuel Maina,Headphones,Unknown Category,3.0,62.93,188.79,M-Pesa,Thika,0.0,Mohamed,188.79,0.0,188.79,2025,10,October,2025-10,Friday
+SO-10277,2025-12-26,Naomi Wambui,Screen,Electronics,3.0,192.44,577.32,Card,Eldoret,0.0,Peter,577.3199999999999,0.0,577.3199999999999,2025,12,December,2025-12,Friday
+SO-10278,2025-04-20,John Kamau,Office Chair,Furniture,6.0,100.39,572.22,Bank Transfer,Unknown City,5.0,Brian,602.34,30.117000000000004,572.2230000000001,2025,4,April,2025-04,Sunday
+SO-10279,2025-04-01,Mercy Chebet,File Cabinet,Furniture,5.0,132.64,663.2,Bank Transfer,Nairobi,0.0,Mohamed,663.1999999999999,0.0,663.1999999999999,2025,4,April,2025-04,Tuesday
+SO-10282,2025-01-01,Peter Kariuki,Wireless Mouse,Electronics,8.0,15.83,126.64,M-Pesa,Naivasha,0.0,Anne,126.64,0.0,126.64,2025,1,January,2025-01,Wednesday
+SO-10283,2025-04-09,James Mbugua,Filing Cabinet,Furniture,3.0,164.52,444.2,Card,Thika,10.0,Mohamed,493.56000000000006,49.35600000000001,444.20400000000006,2025,4,April,2025-04,Wednesday
+SO-10284,2025-01-02,Victor Onyango,Laptop,Electronics,3.0,792.85,2140.7,Bank Transfer,Machakos,10.0,Mohamed,2378.55,237.85500000000002,2140.695,2025,1,January,2025-01,Thursday
+SO-10285,2025-01-24,Kevin Omondi,Wireless Mouse,Electronics,1.0,16.58,16.58,M-Pesa,Nairobi,0.0,Mohamed,16.58,0.0,16.58,2025,1,January,2025-01,Friday
+SO-10286,2025-02-24,Naomi Wambui,Water Bottle,Accessories,2.0,8.67,17.34,Card,Kisumu,0.0,Peter,17.34,0.0,17.34,2025,2,February,2025-02,Monday
+SO-10287,2025-02-06,Esther Wairimu,Smartphone,Electronics,3.0,485.26,1455.78,Cash,Mombasa,0.0,David,1455.78,0.0,1455.78,2025,2,February,2025-02,Thursday
+SO-10289,2025-02-13,James Mbugua,Smartphone,Electronics,4.0,402.54,1529.65,Bank Transfer,Eldoret,5.0,Lucy,1610.16,80.50800000000001,1529.652,2025,2,February,2025-02,Thursday
+SO-10290,2025-03-16,Daniel Kiptoo,Notebook,Stationery,3.0,3.05,9.15,M-Pesa,Kisumu,0.0,Peter,9.149999999999999,0.0,9.149999999999999,2025,3,March,2025-03,Sunday
+SO-10291,2025-01-31,Kevin Omondi,Wireless Mouse,Electronics,6.0,16.74,100.44,Cash,Naivasha,0.0,David,100.44,0.0,100.44,2025,1,January,2025-01,Friday
+SO-10292,2025-03-18,James Mbugua,Printer Ink,Stationery,5.0,26.45,132.25,Bank Transfer,Thika,0.0,Janet,132.25,0.0,132.25,2025,3,March,2025-03,Tuesday
+SO-10293,2025-09-25,John Kamau,Office Chair,Unknown Category,2.0,101.3,202.6,Card,Kisumu,0.0,Peter,202.6,0.0,202.6,2025,9,September,2025-09,Thursday
+SO-10295,2025-02-21,Samuel Maina,Notebook,Stationery,1.0,3.08,3.08,M-Pesa,Eldoret,0.0,Peter,3.08,0.0,3.08,2025,2,February,2025-02,Friday
+SO-10296,2025-03-05,Kevin Omondi,Screen,Electronics,4.0,193.29,734.5,M-Pesa,Machakos,5.0,Anne,773.16,38.658,734.502,2025,3,March,2025-03,Wednesday
+SO-10297,2025-07-25,Kevin Omondi,Desk,Furniture,1.0,261.76,261.76,Bank Transfer,Unknown City,0.0,Lucy,261.76,0.0,261.76,2025,7,July,2025-07,Friday
+SO-10298,2025-12-09,James Mbugua,Printer Ink,Stationery,6.0,21.59,129.54,M-Pesa,Kisumu,0.0,Anne,129.54,0.0,129.54,2025,12,December,2025-12,Tuesday
+SO-10299,2025-04-20,Victor Onyango,Note Book,Stationery,2.0,2.54,4.57,Card,Thika,10.0,Janet,5.08,0.508,4.572,2025,4,April,2025-04,Sunday
+SO-10300,2025-01-06,Brian Mwangi,Bag,Accessories,5.0,29.09,123.63,M-Pesa,Mombasa,15.0,David,145.45,21.8175,123.6325,2025,1,January,2025-01,Monday
+SO-10302,2025-12-26,Grace Wanjiku,Notebook,Stationery,3.0,3.05,9.15,Card,Machakos,0.0,Lucy,9.149999999999999,0.0,9.149999999999999,2025,12,December,2025-12,Friday
+SO-10303,2025-01-04,Faith Achieng,Cable,Accessories,2.0,3.85,6.54,Card,Thika,15.0,Brian,7.7,1.155,6.545,2025,1,January,2025-01,Saturday
+SO-10305,2025-02-06,Daniel Kiptoo,Filing Cabinet,Furniture,3.0,149.88,427.16,Card,Nairobi,5.0,Janet,449.64,22.482,427.158,2025,2,February,2025-02,Thursday
+SO-10306,2025-03-24,Naomi Wambui,Head Phones,Electronics,10.0,58.77,587.7,Cash,Nairobi,0.0,David,587.7,0.0,587.7,2025,3,March,2025-03,Monday
+SO-10307,2025-12-29,Mercy Chebet,Smartphone,Electronics,1.0,374.29,355.58,Card,Naivasha,5.0,Mohamed,374.29,18.7145,355.57550000000003,2025,12,December,2025-12,Monday
+SO-10308,2025-01-18,Samuel Maina,Printer Paper,Stationery,1.0,5.96,5.36,Card,Eldoret,10.0,Brian,5.96,0.596,5.364,2025,1,January,2025-01,Saturday
+SO-10309,2025-04-22,Victor Onyango,Key Board,Electronics,2.0,29.38,55.82,M-Pesa,Naivasha,5.0,Lucy,58.76,2.938,55.821999999999996,2025,4,April,2025-04,Tuesday
+SO-10310,2025-06-22,Esther Wairimu,Water Bottle,Accessories,3.0,10.72,27.34,Cash,Eldoret,15.0,David,32.160000000000004,4.824000000000001,27.336000000000002,2025,6,June,2025-06,Sunday
+SO-10311,2025-01-03,Grace Wanjiku,Ink Cartridge,Stationery,5.0,23.83,113.19,M-Pesa,Naivasha,5.0,Janet,119.14999999999999,5.9575,113.1925,2025,1,January,2025-01,Friday
+SO-10314,2025-04-07,Samuel Maina,Keyboard,Electronics,8.0,26.78,182.1,Card,Kisumu,15.0,Peter,214.24,32.136,182.104,2025,4,April,2025-04,Monday
+SO-10315,2025-05-28,Victor Onyango,Monitor,Electronics,1.0,165.13,156.87,Cash,Machakos,5.0,Anne,165.13,8.2565,156.8735,2025,5,May,2025-05,Wednesday
+SO-10316,2025-09-26,Grace Wanjiku,Office Chair,Furniture,2.0,118.85,225.82,Card,Nairobi,5.0,David,237.7,11.885,225.815,2025,9,September,2025-09,Friday
+SO-10296,2025-04-07,Daniel Kiptoo,Screen,Electronics,6.0,152.98,871.99,Card,Mombasa,5.0,Mohamed,917.8799999999999,45.894,871.9859999999999,2025,4,April,2025-04,Monday
+SO-10319,2025-04-23,Victor Onyango,Smartphone,Electronics,2.0,471.06,895.01,M-Pesa,Thika,5.0,Anne,942.12,47.106,895.014,2025,4,April,2025-04,Wednesday
+SO-10320,2025-12-17,Esther Wairimu,Office Desk,Furniture,4.0,244.58,929.4,Bank Transfer,Thika,5.0,Lucy,978.32,48.916000000000004,929.404,2025,12,December,2025-12,Wednesday
+SO-10321,2025-06-20,Mercy Chebet,Office Chair,Furniture,3.0,123.6,370.8,Bank Transfer,Kisumu,0.0,Brian,370.79999999999995,0.0,370.79999999999995,2025,6,June,2025-06,Friday
+SO-10322,2025-09-16,Peter Kariuki,Printer Paper,Stationery,3.0,6.58,17.77,M-Pesa,Nakuru,10.0,Lucy,19.740000000000002,1.9740000000000002,17.766000000000002,2025,9,September,2025-09,Tuesday
+SO-10324,2025-05-23,Naomi Wambui,Usb Cable,Accessories,4.0,5.08,20.32,M-Pesa,Machakos,0.0,Janet,20.32,0.0,20.32,2025,5,May,2025-05,Friday
+SO-10325,2025-07-16,Faith Achieng,Filing Cabinet,Furniture,3.0,163.78,491.34,Cash,Machakos,0.0,Janet,491.34000000000003,0.0,491.34000000000003,2025,7,July,2025-07,Wednesday
+SO-10072,2025-07-04,Susan Mutua,Filing Cabinet,Furniture,3.0,143.67,431.01,Bank Transfer,Mombasa,0.0,Anne,431.01,0.0,431.01,2025,7,July,2025-07,Friday
+SO-10327,2025-07-19,Peter Kariuki,Cabinet,Furniture,3.0,129.68,330.68,Cash,Eldoret,15.0,Lucy,389.04,58.356,330.684,2025,7,July,2025-07,Saturday
+SO-10328,2025-12-26,Esther Wairimu,Filing Cabinet,Furniture,8.0,152.69,1160.44,Unknown,Kisumu,5.0,Brian,1221.52,61.076,1160.444,2025,12,December,2025-12,Friday
+SO-10329,2025-08-09,Kevin Omondi,Notebook,Stationery,2.0,2.35,4.7,Bank Transfer,Nairobi,0.0,Mohamed,4.7,0.0,4.7,2025,8,August,2025-08,Saturday
+SO-10330,2025-03-08,Naomi Wambui,Keyboard,Electronics,4.0,31.79,114.44,Cash,Thika,10.0,David,127.16,12.716000000000001,114.44399999999999,2025,3,March,2025-03,Saturday
+SO-10332,2025-10-30,Samuel Maina,Desk,Furniture,1.0,235.45,235.45,Bank Transfer,Nakuru,0.0,Mohamed,235.45,0.0,235.45,2025,10,October,2025-10,Thursday
+SO-10334,2025-11-09,Samuel Maina,Office Chair,Furniture,3.0,108.24,324.72,Card,Nairobi,0.0,Mohamed,324.71999999999997,0.0,324.71999999999997,2025,11,November,2025-11,Sunday
+SO-10335,2025-02-06,Susan Mutua,Head Phones,Electronics,2.0,54.85,104.22,Bank Transfer,Eldoret,5.0,Janet,109.7,5.485,104.215,2025,2,February,2025-02,Thursday
+SO-10336,2025-09-02,Naomi Wambui,Headphones,Electronics,3.0,56.45,160.88,Bank Transfer,Nakuru,5.0,Brian,169.35000000000002,8.467500000000001,160.88250000000002,2025,9,September,2025-09,Tuesday
+SO-10337,2025-04-28,Kevin Omondi,Printer Paper,Stationery,4.0,5.38,18.29,Cash,Nakuru,15.0,David,21.52,3.2279999999999998,18.292,2025,4,April,2025-04,Monday
+SO-10338,2025-07-02,Daniel Kiptoo,Laptop,Electronics,4.0,923.6,3140.24,Bank Transfer,Machakos,15.0,Peter,3694.4,554.16,3140.2400000000002,2025,7,July,2025-07,Wednesday
+SO-10339,2025-10-31,Daniel Kiptoo,Filing Cabinet,Furniture,5.0,153.28,766.4,Bank Transfer,Kisumu,0.0,Anne,766.4,0.0,766.4,2025,10,October,2025-10,Friday
+SO-10340,2025-09-07,Faith Achieng,Office Chair,Furniture,1.0,99.01,94.06,Card,Naivasha,5.0,Mohamed,99.01,4.950500000000001,94.0595,2025,9,September,2025-09,Sunday
+SO-10341,2025-08-16,Kevin Omondi,Filing Cabinet,Furniture,1.0,152.66,137.39,Bank Transfer,Eldoret,10.0,Anne,152.66,15.266,137.394,2025,8,August,2025-08,Saturday
+SO-10343,2025-12-09,Samuel Maina,Cabinet,Furniture,6.0,142.12,724.81,M-Pesa,Machakos,15.0,Brian,852.72,127.908,724.812,2025,12,December,2025-12,Tuesday
+SO-10344,2025-10-15,Esther Wairimu,Notebook,Stationery,3.0,2.57,7.71,Unknown,Nairobi,0.0,Mohamed,7.709999999999999,0.0,7.709999999999999,2025,10,October,2025-10,Wednesday
+SO-10345,2025-09-23,Mary Njeri,Headphones,Electronics,1.0,52.22,52.22,Bank Transfer,Kisumu,0.0,David,52.22,0.0,52.22,2025,9,September,2025-09,Tuesday
+SO-10347,2025-04-24,Victor Onyango,Notebook,Stationery,3.0,2.23,6.69,Bank Transfer,Mombasa,0.0,Brian,6.6899999999999995,0.0,6.6899999999999995,2025,4,April,2025-04,Thursday
+SO-10350,2025-03-26,Susan Mutua,Filing Cabinet,Furniture,2.0,142.45,284.9,Card,Nairobi,0.0,Lucy,284.9,0.0,284.9,2025,3,March,2025-03,Wednesday
+SO-10351,2025-05-11,Brian Mwangi,Bag,Accessories,3.0,34.11,92.1,Cash,Kisumu,10.0,Peter,102.33,10.233,92.097,2025,5,May,2025-05,Sunday
+SO-10352,2025-09-19,Peter Kariuki,Laptop,Electronics,2.0,902.93,1625.27,M-Pesa,Nakuru,10.0,David,1805.86,180.586,1625.274,2025,9,September,2025-09,Friday
+SO-10354,2025-11-08,Naomi Wambui,Printer Ink,Stationery,1.0,26.36,26.36,Cash,Nakuru,0.0,Mohamed,26.36,0.0,26.36,2025,11,November,2025-11,Saturday
+SO-10355,2025-10-28,Esther Wairimu,Desk,Furniture,4.0,182.24,728.96,Cash,Naivasha,0.0,Anne,728.96,0.0,728.96,2025,10,October,2025-10,Tuesday
+SO-10356,2025-06-12,Mary Njeri,Smartphone,Electronics,4.0,508.45,2033.8,Card,Nakuru,0.0,Lucy,2033.8,0.0,2033.8,2025,6,June,2025-06,Thursday
+SO-10357,2025-06-28,Mary Njeri,Back Pack,Accessories,1.0,39.73,33.77,M-Pesa,Mombasa,15.0,Brian,39.73,5.959499999999999,33.7705,2025,6,June,2025-06,Saturday
+SO-10358,2025-01-18,Amina Otieno,Headphones,Electronics,1.0,63.29,63.29,M-Pesa,Thika,0.0,Brian,63.29,0.0,63.29,2025,1,January,2025-01,Saturday
+SO-10359,2025-07-25,Peter Kariuki,Office Chair,Furniture,10.0,141.91,1419.1,Cash,Kisumu,0.0,Lucy,1419.1,0.0,1419.1,2025,7,July,2025-07,Friday
+SO-10360,2025-07-11,Mercy Chebet,Headphones,Electronics,2.0,55.28,110.56,M-Pesa,Machakos,0.0,Brian,110.56,0.0,110.56,2025,7,July,2025-07,Friday
+SO-10361,2025-09-14,Brian Mwangi,Desk,Furniture,2.0,202.44,404.88,M-Pesa,Eldoret,0.0,Peter,404.88,0.0,404.88,2025,9,September,2025-09,Sunday
+SO-10363,2025-08-11,Mercy Chebet,Screen,Unknown Category,3.0,185.08,555.24,Card,Naivasha,0.0,Janet,555.24,0.0,555.24,2025,8,August,2025-08,Monday
+SO-10364,2025-06-03,Peter Kariuki,Water Bottle,Accessories,6.0,8.23,49.38,Card,Nakuru,0.0,Janet,49.38,0.0,49.38,2025,6,June,2025-06,Tuesday
+SO-10365,2025-01-03,Samuel Maina,Printer Ink,Stationery,2.0,25.27,48.01,Cash,Mombasa,5.0,Mohamed,50.54,2.527,48.013,2025,1,January,2025-01,Friday
+SO-10368,2025-12-07,John Kamau,Headphones,Electronics,2.0,58.47,105.25,Unknown,Kisumu,10.0,Brian,116.94,11.694,105.246,2025,12,December,2025-12,Sunday
+SO-10369,2025-08-05,Grace Wanjiku,Office Desk,Unknown Category,3.0,194.71,554.92,Cash,Kisumu,5.0,David,584.13,29.206500000000002,554.9235,2025,8,August,2025-08,Tuesday
+SO-10370,2025-11-06,Faith Achieng,Water Bottle,Accessories,1.0,11.35,10.78,Bank Transfer,Machakos,5.0,Mohamed,11.35,0.5675,10.782499999999999,2025,11,November,2025-11,Thursday
+SO-10371,2025-07-06,Naomi Wambui,Monitor,Electronics,4.0,159.45,637.8,Bank Transfer,Nakuru,0.0,Peter,637.8,0.0,637.8,2025,7,July,2025-07,Sunday
+SO-10372,2025-01-19,John Kamau,Office Chair,Furniture,4.0,128.72,514.88,M-Pesa,Unknown City,0.0,Brian,514.88,0.0,514.88,2025,1,January,2025-01,Sunday
+SO-10374,2025-09-17,James Mbugua,Smartphone,Electronics,1.0,466.34,466.34,Bank Transfer,Mombasa,0.0,Peter,466.34,0.0,466.34,2025,9,September,2025-09,Wednesday
+SO-10376,2025-05-08,Peter Kariuki,Ink Cartridge,Stationery,1.0,20.27,20.27,Cash,Kisumu,0.0,Anne,20.27,0.0,20.27,2025,5,May,2025-05,Thursday
+SO-10377,2025-11-12,Esther Wairimu,Key Board,Electronics,8.0,32.53,260.24,Bank Transfer,Nakuru,0.0,Lucy,260.24,0.0,260.24,2025,11,November,2025-11,Wednesday
+SO-10379,2025-01-31,James Mbugua,Bag,Accessories,4.0,30.96,123.84,M-Pesa,Nairobi,0.0,Janet,123.84,0.0,123.84,2025,1,January,2025-01,Friday
+SO-10381,2025-09-30,Grace Wanjiku,Usb Cable,Accessories,1.0,5.43,5.43,Card,Thika,0.0,Anne,5.43,0.0,5.43,2025,9,September,2025-09,Tuesday
+SO-10382,2025-10-27,John Kamau,Office Chair,Furniture,6.0,106.1,541.11,Cash,Eldoret,15.0,Lucy,636.5999999999999,95.48999999999998,541.1099999999999,2025,10,October,2025-10,Monday
+SO-10383,2025-07-01,Paul Ochieng,Filing Cabinet,Furniture,6.0,148.69,758.32,Cash,Mombasa,15.0,Mohamed,892.14,133.821,758.319,2025,7,July,2025-07,Tuesday
+SO-10384,2025-07-04,Unknown Customer,Smartphone,Electronics,1.0,515.92,515.92,Card,Eldoret,0.0,Brian,515.92,0.0,515.92,2025,7,July,2025-07,Friday
+SO-10385,2025-02-01,Naomi Wambui,Usb Cable,Accessories,1.0,5.03,5.03,M-Pesa,Nairobi,0.0,Peter,5.03,0.0,5.03,2025,2,February,2025-02,Saturday
+SO-10386,2025-11-03,Susan Mutua,Bottle,Accessories,3.0,8.59,21.9,M-Pesa,Mombasa,15.0,David,25.77,3.8655,21.9045,2025,11,November,2025-11,Monday
+SO-10387,2025-12-04,Peter Kariuki,Wireless Mouse,Electronics,4.0,19.57,78.28,Cash,Eldoret,0.0,Janet,78.28,0.0,78.28,2025,12,December,2025-12,Thursday
+SO-10388,2025-06-15,Susan Mutua,Mouse,Electronics,12.0,21.24,254.88,M-Pesa,Eldoret,0.0,Janet,254.88,0.0,254.88,2025,6,June,2025-06,Sunday
+SO-10389,2025-08-23,Kevin Omondi,Smartphone,Electronics,1.0,515.13,515.13,Bank Transfer,Nairobi,0.0,Brian,515.13,0.0,515.13,2025,8,August,2025-08,Saturday
+SO-10390,2025-11-22,Kevin Omondi,Headphones,Electronics,1.0,58.23,58.23,Card,Naivasha,0.0,David,58.23,0.0,58.23,2025,11,November,2025-11,Saturday
+SO-10391,2025-07-20,Mary Njeri,Usb Cable,Accessories,1.0,5.04,5.04,M-Pesa,Thika,0.0,David,5.04,0.0,5.04,2025,7,July,2025-07,Sunday
+SO-10392,2025-05-20,Grace Wanjiku,Cabinet,Furniture,6.0,128.39,654.79,Cash,Nakuru,15.0,Brian,770.3399999999999,115.55099999999999,654.789,2025,5,May,2025-05,Tuesday
+SO-10393,2025-02-12,Faith Achieng,Office Chair,Furniture,12.0,123.77,1262.45,Cash,Nakuru,15.0,Peter,1485.24,222.786,1262.454,2025,2,February,2025-02,Wednesday
+SO-10394,2025-08-24,Esther Wairimu,Desk,Furniture,1.0,186.8,158.78,Card,Nairobi,15.0,Peter,186.8,28.02,158.78,2025,8,August,2025-08,Sunday
+SO-10395,2025-11-28,Mary Njeri,Ink Cartridge,Stationery,4.0,19.59,78.36,Card,Thika,0.0,Anne,78.36,0.0,78.36,2025,11,November,2025-11,Friday
+SO-10396,2025-06-01,Victor Onyango,Water Bottle,Accessories,4.0,9.42,37.68,Card,Thika,0.0,Mohamed,37.68,0.0,37.68,2025,6,June,2025-06,Sunday
+SO-10397,2025-06-05,Unknown Customer,Monitor,Electronics,3.0,172.36,517.08,Card,Nakuru,0.0,Mohamed,517.08,0.0,517.08,2025,6,June,2025-06,Thursday
+SO-10398,2025-06-14,Grace Wanjiku,Monitor,Electronics,2.0,181.92,363.84,M-Pesa,Naivasha,0.0,Lucy,363.84,0.0,363.84,2025,6,June,2025-06,Saturday
+SO-10399,2025-12-28,Peter Kariuki,Desk,Furniture,3.0,196.58,589.74,M-Pesa,Naivasha,0.0,Peter,589.74,0.0,589.74,2025,12,December,2025-12,Sunday
+SO-10400,2025-02-02,Mary Njeri,Smartphone,Electronics,1.0,371.97,371.97,Cash,Kisumu,0.0,Lucy,371.97,0.0,371.97,2025,2,February,2025-02,Sunday
+SO-10402,2025-07-11,Mary Njeri,Wireless  Mouse,Electronics,8.0,22.64,163.01,M-Pesa,Thika,10.0,Anne,181.12,18.112000000000002,163.008,2025,7,July,2025-07,Friday
+SO-10403,2025-03-14,Esther Wairimu,Keyboard,Unknown Category,10.0,32.25,322.5,Bank Transfer,Kisumu,0.0,Janet,322.5,0.0,322.5,2025,3,March,2025-03,Friday
+SO-10404,2025-01-13,Samuel Maina,Smartphone,Electronics,4.0,371.98,1487.92,Cash,Nakuru,0.0,Peter,1487.92,0.0,1487.92,2025,1,January,2025-01,Monday
+SO-10405,2025-04-02,John Kamau,Water Bottle,Accessories,1.0,8.13,8.13,Card,Eldoret,0.0,David,8.13,0.0,8.13,2025,4,April,2025-04,Wednesday
+SO-10406,2025-12-15,Peter Kariuki,Office Chair,Furniture,4.0,139.2,528.96,Card,Mombasa,5.0,David,556.8,27.84,528.9599999999999,2025,12,December,2025-12,Monday
+SO-10407,2025-05-26,Faith Achieng,Head Phones,Electronics,8.0,68.65,549.2,M-Pesa,Mombasa,0.0,David,549.2,0.0,549.2,2025,5,May,2025-05,Monday
+SO-10408,2025-08-01,Mary Njeri,Laptop,Electronics,1.0,788.58,788.58,Card,Nairobi,0.0,Janet,788.58,0.0,788.58,2025,8,August,2025-08,Friday
+SO-10410,2025-12-05,Peter Kariuki,Mouse,Electronics,1.0,22.69,22.69,Bank Transfer,Nakuru,0.0,Janet,22.69,0.0,22.69,2025,12,December,2025-12,Friday
+SO-10411,2025-10-08,Esther Wairimu,File Cabinet,Furniture,5.0,135.85,577.36,M-Pesa,Naivasha,15.0,David,679.25,101.8875,577.3625,2025,10,October,2025-10,Wednesday
+SO-10414,2025-06-03,Victor Onyango,Wireless  Mouse,Electronics,5.0,20.33,86.4,Card,Nairobi,15.0,Lucy,101.64999999999999,15.247499999999999,86.40249999999999,2025,6,June,2025-06,Tuesday
+SO-10415,2025-12-04,Unknown Customer,Cable,Accessories,3.0,4.5,12.82,Card,Nakuru,5.0,Janet,13.5,0.675,12.825,2025,12,December,2025-12,Thursday
+SO-10416,2025-12-01,Brian Mwangi,Filing Cabinet,Unknown Category,3.0,165.19,495.57,Card,Mombasa,0.0,Janet,495.57,0.0,495.57,2025,12,December,2025-12,Monday
+SO-10417,2025-01-02,Brian Mwangi,Monitor,Electronics,5.0,166.03,705.63,M-Pesa,Kisumu,15.0,Peter,830.15,124.5225,705.6274999999999,2025,1,January,2025-01,Thursday
+SO-10418,2025-11-22,Naomi Wambui,Mouse,Electronics,3.0,21.31,54.34,Cash,Unknown City,15.0,Peter,63.92999999999999,9.5895,54.34049999999999,2025,11,November,2025-11,Saturday
+SO-10419,2025-12-14,Susan Mutua,Headphones,Electronics,4.0,59.67,226.75,Bank Transfer,Thika,5.0,Peter,238.68,11.934000000000001,226.746,2025,12,December,2025-12,Sunday
+SO-10421,2025-11-08,Mercy Chebet,Desk,Furniture,2.0,214.54,429.08,Unknown,Eldoret,0.0,Peter,429.08,0.0,429.08,2025,11,November,2025-11,Saturday
+SO-10423,2025-07-06,Amina Otieno,Monitor,Electronics,2.0,170.32,323.61,Bank Transfer,Nakuru,5.0,Mohamed,340.64,17.032,323.608,2025,7,July,2025-07,Sunday
+SO-10424,2025-11-30,Kevin Omondi,Laptop,Electronics,2.0,928.72,1764.57,Card,Thika,5.0,Peter,1857.44,92.87200000000001,1764.568,2025,11,November,2025-11,Sunday
+SO-10425,2025-01-21,Kevin Omondi,Backpack,Accessories,1.0,33.76,33.76,Cash,Thika,0.0,Janet,33.76,0.0,33.76,2025,1,January,2025-01,Tuesday
+SO-10426,2025-09-03,Kevin Omondi,Ink Cartridge,Stationery,3.0,18.91,56.73,Card,Kisumu,0.0,Janet,56.730000000000004,0.0,56.730000000000004,2025,9,September,2025-09,Wednesday
+SO-10427,2025-07-18,Faith Achieng,Office Desk,Furniture,2.0,221.49,442.98,Bank Transfer,Kisumu,0.0,Janet,442.98,0.0,442.98,2025,7,July,2025-07,Friday
+SO-10429,2025-01-28,Esther Wairimu,Wireless Mouse,Electronics,2.0,19.11,38.22,M-Pesa,Mombasa,0.0,Janet,38.22,0.0,38.22,2025,1,January,2025-01,Tuesday
+SO-10431,2025-04-29,Daniel Kiptoo,Screen,Electronics,2.0,158.19,316.38,M-Pesa,Thika,0.0,Mohamed,316.38,0.0,316.38,2025,4,April,2025-04,Tuesday
+SO-10432,2025-01-22,Naomi Wambui,Water Bottle,Accessories,5.0,11.21,47.64,M-Pesa,Kisumu,15.0,Anne,56.050000000000004,8.4075,47.642500000000005,2025,1,January,2025-01,Wednesday
+SO-10433,2025-07-22,Lilian Adhiambo,Office Desk,Furniture,3.0,194.32,553.81,Cash,Nakuru,5.0,Janet,582.96,29.148000000000003,553.812,2025,7,July,2025-07,Tuesday
+SO-10434,2025-01-16,Victor Onyango,Laptop,Electronics,2.0,854.33,1708.66,M-Pesa,Machakos,0.0,Peter,1708.66,0.0,1708.66,2025,1,January,2025-01,Thursday
+SO-10435,2025-12-19,Victor Onyango,Smartphone,Unknown Category,1.0,448.35,425.93,Cash,Naivasha,5.0,Anne,448.35,22.417500000000004,425.9325,2025,12,December,2025-12,Friday
+SO-10436,2025-09-17,Peter Kariuki,Headphones,Electronics,1.0,66.6,56.61,M-Pesa,Eldoret,15.0,Anne,66.6,9.989999999999998,56.61,2025,9,September,2025-09,Wednesday
+SO-10437,2025-10-09,Grace Wanjiku,Ink Cartridge,Stationery,3.0,18.88,50.98,Cash,Eldoret,10.0,David,56.64,5.664000000000001,50.976,2025,10,October,2025-10,Thursday
+SO-10438,2025-07-12,Daniel Kiptoo,Backpack,Accessories,3.0,32.98,98.94,Bank Transfer,Nakuru,0.0,Lucy,98.94,0.0,98.94,2025,7,July,2025-07,Saturday
+SO-10439,2025-06-02,Kevin Omondi,Water Bottle,Unknown Category,3.0,10.94,29.54,M-Pesa,Eldoret,10.0,David,32.82,3.282,29.538,2025,6,June,2025-06,Monday
+SO-10440,2025-11-27,Mercy Chebet,Bottle,Accessories,1.0,10.51,9.98,Card,Machakos,5.0,Brian,10.51,0.5255,9.9845,2025,11,November,2025-11,Thursday
+SO-10441,2025-12-05,Victor Onyango,Backpack,Accessories,2.0,35.88,61.0,Card,Naivasha,15.0,Peter,71.76,10.764000000000001,60.996,2025,12,December,2025-12,Friday
+SO-10442,2025-12-18,John Kamau,Office Chair,Furniture,6.0,135.95,774.92,Cash,Nairobi,5.0,Anne,815.6999999999999,40.785,774.915,2025,12,December,2025-12,Thursday
+SO-10443,2025-08-21,Lilian Adhiambo,Office Chair,Furniture,3.0,104.18,312.54,Bank Transfer,Kisumu,0.0,Mohamed,312.54,0.0,312.54,2025,8,August,2025-08,Thursday
+SO-10446,2025-03-28,Esther Wairimu,Bag,Accessories,6.0,37.68,214.78,M-Pesa,Unknown City,5.0,Anne,226.07999999999998,11.304,214.77599999999998,2025,3,March,2025-03,Friday
+SO-10447,2025-05-14,Lilian Adhiambo,Office Chair,Furniture,10.0,139.88,1398.8,Card,Kisumu,0.0,Peter,1398.8,0.0,1398.8,2025,5,May,2025-05,Wednesday
+SO-10448,2025-05-28,Mary Njeri,Headphones,Electronics,1.0,49.48,49.48,Bank Transfer,Nakuru,0.0,Lucy,49.48,0.0,49.48,2025,5,May,2025-05,Wednesday
+SO-10449,2025-05-04,Peter Kariuki,Wireless Mouse,Electronics,1.0,16.73,15.06,M-Pesa,Eldoret,10.0,Peter,16.73,1.673,15.057,2025,5,May,2025-05,Sunday
+SO-10450,2025-09-13,Samuel Maina,Wireless  Mouse,Electronics,2.0,21.28,40.43,Card,Nairobi,5.0,Janet,42.56,2.128,40.432,2025,9,September,2025-09,Saturday

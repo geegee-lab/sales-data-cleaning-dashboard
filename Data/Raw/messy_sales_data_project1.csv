@@ -1,0 +1,473 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Quantity,Unit_Price,Sales,Payment_Method,City,Discount,Sales_Rep
+SO-10001,06/05/2025,James Mbugua ,LAPTOP,electronics,1,943.46,1460.07,bank transfer,Mombasa,0,Peter
+SO-10002,"February 10, 2025",DANIEL KIPTOO,SmartPhone ,electronics,1,373.97,373.97,Mpesa,Machakos ,0,Janet
+SO-10003,2025-04-28, Brian Mwangi,Desk,Furniture,4,200.75,803.0,mpesa, Nairobi,0,Lucy
+SO-10004,09/28/2025,AMINA OTIENO,Bag,Accessories,4,28.94,115.76,mpesa,Mombasa ,0,Brian
+SO-10005,02/27/2025,Peter Kariuki ,Printer Paper,Stationery,4,5.4,21.6,Bank,Nakuru ,15,Brian
+SO-10006,"January 11, 2025",Amina Otieno,SMARTPHONE,Electronics,5,392.99,1964.95,Debit Card,THIKA,15,Janet
+SO-10007,08/05/2025,Esther Wairimu ,Desk,Furniture,5,$223.91,1119.55,M-Pesa,Thika,0,Mohamed
+SO-10008,"December 23, 2025",Mary Njeri ,Office chair ,Furniture,4,136.98,547.92,Mpesa, Naivasha,0,Brian
+SO-10009,05/03/2025, Peter Kariuki,HEADPHONES, Electronics ,3,57.88,173.64,bank transfer,Nairobi,10,David
+SO-10010,03/21/2025, Susan Mutua, Monitor ,Electronics,6,$153.71,922.26,mpesa,,0,David
+SO-10011,17-Mar-2025,Brian Mwangi, Backpack ,Accessories,5,31.0,$155.00,Bank,THIKA,15,Peter
+SO-10012,24/04/2025,Peter Kariuki ,Lap top,Electronics,2,841.89,2761.65,Cash,thika,0,Anne
+SO-10013,, James Mbugua,Office Chair,Furniture,2,128.27,256.54,M pesa,KISUMU,0,Mohamed
+SO-10014,12/02/2025,john kamau, Backpack ,Accessories,4,30.17,$120.68,M-Pesa,Nairobi ,15,Lucy
+SO-10015,24-Feb-2025,Victor Onyango ,Headphones,,1,61.44,61.44,mpesa,Kisumu,5,Peter
+SO-10016,17/11/2025,PETER KARIUKI,Bottle,Accessories,1,9.65,9.65,bank transfer,,0,Peter
+SO-10017,23-Apr-2025, Amina Otieno, Water Bottle ,Accessories,5,11.52,57.6,M-Pesa,Eldoret ,5,Anne
+SO-10018,2025-11-29, Amina Otieno,desk,furniture,1,196.81,196.81,cash,Nakuru ,5,Anne
+SO-10019,12/23/2025,Kevin Omondi,Keyboard,electronics,3,23.94,71.82,mpesa,nakuru,10,Peter
+SO-10020,02/14/2025,Paul Ochieng ,ink cartridge,Stationery,2,21.16,42.32,Card,MACHAKOS,0,Janet
+SO-10021,"October 11, 2025",Lilian Adhiambo, Desk ,Furniture,1,242.52,242.52,Card, Eldoret,0,Anne
+SO-10022,13/35/2025,Mercy Chebet,monitor,Electronics,6,172.93,1037.58,Mpesa,Kisumu ,5,Peter
+SO-10023,"January 31, 2025",JOHN KAMAU, Backpack ,Accessories,3,$35.29,105.87,Card,naivasha,0,Janet
+SO-10024,31/01/2025,lilian adhiambo,Wireless Mouse,Electronics,2,20.15,40.3,Cash,nakuru,0,Mohamed
+SO-10025,16-Feb-2025,Victor Onyango,Head phones,Electronics,4,48.69,$194.76,BANK,THIKA,10,Janet
+SO-10026,03/09/2025,,Chair,Furniture,-2,139.74,-279.48,M-Pesa,Naivasha,0,David
+SO-10027,13/35/2025,Samuel Maina,Cable,Accessories,3,5.5,16.5,bank transfer,Mombasa ,0,Mohamed
+SO-10028,, Kevin Omondi,Printer Paper,Stationery,10,7.14,71.4,cash, Nakuru,15,Peter
+SO-10029,12/22/2025,brian mwangi,printer paper,Stationery,3,7.19,error,bank transfer, Nakuru,0,Brian
+SO-10030,08/22/2025,MERCY CHEBET,MONITOR,Electronics,,191.36,0.0,bank transfer,kisumu,15,Janet
+SO-10031,08-Jun-2025,KEVIN OMONDI,Filing Cabinet,Furniture,1,176.23,176.23,cash,Kisumu ,15,Peter
+SO-10032,01/08/2025,VICTOR ONYANGO,Cable,Accessories,2,5.52,11.04,Cash,Nakuru ,0,David
+SO-10033,"August 03, 2025", Esther Wairimu, Monitor ,Electronics,2,151.11,$302.22,card,mombasa,5,Janet
+SO-10022,17/10/2025,JOHN KAMAU,keyboard,Electronics,5,34.86,174.3,Cash, Nairobi,5,Lucy
+SO-10035,"August 20, 2025",Naomi Wambui ,Backpack,Accessories,3,$41.27,123.81,M pesa,Eldoret,10,Brian
+SO-10036,21-Apr-2025, Susan Mutua, smartphone,Electronics,2,436.68,873.36,mpesa,mombasa,15,Janet
+SO-10037,"February 23, 2025",MERCY CHEBET,OFFICE CHAIR,Furniture,4,142.58,570.32,Bank,ELDORET,0,Lucy
+SO-10038,29/09/2025,Mary Njeri,Laptop,Electronics,1,951.65,951.65,card,naivasha,15,Brian
+SO-10039,2025-02-30,mary njeri,keyboard,Electronics,4,28.69,114.76,Credit Card,Naivasha ,15,Peter
+SO-10040,10-Feb-2025, John Kamau, Notebook ,Stationery,3,2.94,8.82,bank transfer,Thika ,10,Brian
+SO-10041,19-Mar-2025, Peter Kariuki,DESK,Furniture,2,232.65,465.3,bank transfer,kisumu,5,Lucy
+SO-10042,16/09/2025,PAUL OCHIENG,Desk,Furniture,2,231.49,462.98, CASH ,naivasha,0,Janet
+SO-10043,14-Oct-2025,KEVIN OMONDI,SMARTPHONE,Electronics,3,417.92,1253.76,cash,Machakos ,10%,Mohamed
+SO-10044,20/03/2025,Samuel Maina ,Bag,Accessories,4,39.08,156.32,M-Pesa, Nakuru,10,Peter
+SO-10045,27-Jan-2025, Grace Wanjiku,INK,Stationery,1,19.51,19.51,cash,NAIROBI,0,Peter
+SO-10046,23/12/2025,,File Cabinet,,2,153.86,307.72,M-Pesa,NAIROBI,10, lucy 
+SO-10047,2025-04-06,james mbugua,Bag, Accessories ,6,39.06,234.36,Credit Card,KISUMU,15,Janet
+SO-10048,01/19/2025,Brian Mwangi,Screen,Electronics,3,$191.18,573.54,Debit Card,Eldoret ,0,Peter
+SO-10049,10-Feb-2025,James Mbugua ,Screen,Electronics,2,164.62,329.24,Debit Card,Kisumu,0,Lucy
+SO-10050,05-Jul-2025,Kevin Omondi ,USB CABLE,Accessories,3,4.27,12.81,Mpesa,MACHAKOS,0,Janet
+SO-10051,12/08/2025,peter kariuki,HEADPHONES,Electronics,3,51.17,153.51,cash,Thika,15,Lucy
+SO-10052,19-Aug-2025,Lilian Adhiambo,Desk,Furniture,6,192.33,1153.98,mpesa,Nakuru ,0,Brian
+SO-10053,"June 22, 2025",Grace Wanjiku, Monitor ,Electronics,4,176.14,704.56,M-Pesa,Thika ,10,Mohamed
+SO-10054,"July 09, 2025",Paul Ochieng ,notebook,Stationery,8,3.03,24.24,,Thika,0,Anne
+SO-10055,, Grace Wanjiku,Printer Ink,Stationery,2,$23.57,47.14,M pesa, Mombasa,5,Brian
+SO-10056,18-Sep-2025,kevin omondi,key board,Electronics,6,28.2,169.2,Cash,mombasa,10,Peter
+SO-10031,23/10/2025,MARY NJERI,Chair,Furniture,5,106.53,532.65,Bank, Mombasa,10,Brian
+SO-10058,"June 25, 2025",victor onyango, Printer Paper ,Stationery,1,5.81,5.81,cash,Machakos ,5,Peter
+SO-10059,27-Jun-2025,john kamau,Monitor,Electronics,1,178.87,error,mpesa,Kisumu,5,Mohamed
+SO-10060,"November 30, 2025",Amina Otieno ,Filing Cabinet,Furniture,6,price missing,1065.42,M pesa,MACHAKOS,0,David
+SO-10061,13/35/2025,peter kariuki,Screen,Electronics,6,178.83,1072.98,card,,15,Janet
+SO-10062,12/27/2025,peter kariuki, Notebook ,Stationery,2,3.04,6.08,mpesa,Nairobi ,0,Brian
+SO-10063,24-Sep-2025,Lilian Adhiambo ,Wireless mouse ,Electronics,1,KES 21,$20.70,Card,nairobi,15,Anne
+SO-10064,03/04/2025,naomi wambui,Office chair ,Furniture,6,137.98,827.88,,Nakuru ,15,Peter
+SO-10065,2025-04-07, Samuel Maina,Wireless mouse ,electronics,1,$20.93,20.93,BANK, Mombasa,0,Brian
+SO-10066,05/02/2025,JAMES MBUGUA,HEADPHONES,Electronics,6,57.65,345.9,bank transfer,Nakuru,0,Lucy
+SO-10067,29/09/2025,susan mutua, Notebook ,Stationery,4,2.73,10.92,Cash,kisumu,0,David
+SO-10068,10/10/2025, James Mbugua,notebook,Stationery,2,2.45,$4.90,mpesa,naivasha,0,Lucy
+SO-10069,12-May-2025,mercy chebet,WATER BOTTLE,Accessories,3,11.71,17.86,,machakos,0,Brian
+SO-10070,13/35/2025, James Mbugua,Laptop,,5,758.89,3794.45,Debit Card,Nakuru,0,Anne
+SO-10071,17-Feb-2025,brian mwangi,USB Cable,Accessories,3,5.44,16.32,card,NAIVASHA,0,David
+SO-10072,02/09/2025,Daniel Kiptoo ,Screen,Electronics,5,158.14,790.7,M pesa, Thika,0,David
+SO-10073,01/06/2025,Kevin Omondi , smartphone,Electronics,2,484.91,969.82,Mpesa,Eldoret,0,Anne
+SO-10074,24/09/2025,Faith Achieng ,key board,Electronics,2,26.56,53.12,bank transfer, Thika,15,Mohamed
+SO-10075,01-Apr-2025, Victor Onyango,A4 paper,Stationery,2,5.58,11.16,BANK,THIKA,0,Janet
+SO-10076,"August 18, 2025",Mercy Chebet ,Notebook, Stationery ,10,3.04,30.4,bank transfer,thika,0,Brian
+SO-10077,11-Jul-2025, Victor Onyango, Keyboard ,electronics,1,34.34,34.34,Credit Card,nairobi,0%,Mohamed
+SO-10078,22/09/2025,Esther Wairimu ,wireless mouse,Electronics,3,17.19,51.57,BANK, Eldoret,5,Lucy
+SO-10079,09-Nov-2025, Paul Ochieng,Bag,Accessories,3,33.05,99.15,Bank,KISUMU,5,Peter
+SO-10080,06/09/2025,LILIAN ADHIAMBO,Desk,Furniture,5,242.43,1212.15,cash,nakuru,0,Peter
+SO-10081,01/12/2025,paul ochieng,Notebook,Stationery,1,2.81,2.81,mpesa,Machakos ,15,Peter
+SO-10082,11-Mar-2025, Naomi Wambui,Ink Cartridge,Stationery,5,23.78,118.9,Credit Card,MACHAKOS,0,Anne
+SO-10083,"February 02, 2025",john kamau,HEADPHONES,Electronics,1,$63.52,,BANK,,5,David
+SO-10084,02/17/2025, Naomi Wambui,INK,Stationery,,price missing,22.9, CASH ,Kisumu ,15,Mohamed
+SO-10085,25/11/2025, Samuel Maina,usb cable,Accessories,1,3.98,3.98,cash, Naivasha,10,Anne
+SO-10086,"September 23, 2025",peter kariuki,office chair,Furniture,2,$138.63,277.26,Debit Card,KISUMU,0%, anne 
+SO-10087,"July 23, 2025", Esther Wairimu,Filing Cabinet,Furniture,1,179.76,179.76,BANK,Nakuru,5,Anne
+SO-10088,2025-03-03,Mary Njeri,monitor,Electronics,2,182.91,365.82,M-Pesa, Eldoret,10,Peter
+SO-10089,,AMINA OTIENO,Monitor,Electronics,8,183.4,1467.2,Cash, Machakos,5,Mohamed
+SO-10090,2025-08-22, Peter Kariuki, smartphone,Electronics,12,490.72,,,Eldoret ,15,David
+SO-10091,2025-02-17,JAMES MBUGUA,Wireless mouse ,Electronics,3,$20.11,60.33,bank transfer,Eldoret,0,David
+SO-10092,26-Mar-2025, James Mbugua,Wireless Mouse,Electronics,5,20.94,104.7,card,KISUMU,5,Brian
+SO-10093,2025-03-04, John Kamau,usb cable,Accessories,3,$3.86,11.58,BANK,mombasa,5,Lucy
+SO-10094,16-Dec-2025, Mary Njeri,Lap top,Electronics,3,885.37,2656.11,Cash,eldoret,5,Mohamed
+SO-10095,2025-04-23,brian mwangi,Office Desk,Furniture,1,223.33,223.33,BANK,Nakuru,15,Anne
+SO-10096,"March 14, 2025", Mercy Chebet, Backpack ,accessories,two,35.4,35.4, CASH ,Mombasa ,10,Mohamed
+SO-10097,06/22/2025,Paul Ochieng,Backpack,Accessories,10,31.94,319.4,Debit Card,NAIVASHA,10,Brian
+SO-10098,03/14/2025,Susan Mutua,File Cabinet,Furniture,3,$137.72,,Debit Card,THIKA,5,Brian
+SO-10099,30/11/2025,Amina Otieno , USB Cable ,Accessories,1,5.44,9.38,cash,kisumu,10,Mohamed
+SO-10100,"July 21, 2025",BRIAN MWANGI,Smartphone,Electronics,3,406.02,1218.06, CASH ,Eldoret ,5%,Lucy
+SO-10101,01/02/2025,Grace Wanjiku,Chair,Furniture,1,142.17,142.17,Mpesa,NAIVASHA,10,Lucy
+SO-10102,2025-03-06,Paul Ochieng,keyboard,Electronics,2,30.03,84.72, CASH ,naivasha,0,Anne
+SO-10103,07/30/2025,samuel maina,CABINET,Furniture,4,$163.30,653.2,bank transfer,nakuru,15,David
+SO-10104,18-May-2025,PAUL OCHIENG,A4 paper,Stationery,6,5.85,26.35,M-Pesa, Eldoret,0,Lucy
+SO-10105,10-Jul-2025,Mercy Chebet, laptop,Electronics,4,777.89,3111.56,bank transfer,Nairobi,0,Anne
+SO-10106,05-Aug-2025,john kamau,OFFICE CHAIR,Furniture,1,114.96,205.19,Bank,Nakuru ,10,Peter
+SO-10107,15/12/2025,peter kariuki,NOTEBOOK, Stationery ,4,2.35,9.4, CASH ,Machakos,0,David
+SO-10108,04/24/2025, Esther Wairimu,Headphones,Electronics,5,$67.52,337.6,card,Mombasa ,0,Lucy
+SO-10109,09/07/2025,NAOMI WAMBUI,Wireless Mouse,Electronics,3,16.68,59.74,bank transfer,,0,Janet
+SO-10110,"September 15, 2025",Brian Mwangi,SmartPhone ,Electronics,2,508.43,1016.86,,machakos,0,Lucy
+SO-10111,"January 25, 2025", Naomi Wambui, Water Bottle ,,1,,10.74,Bank,MOMBASA,10,Anne
+SO-10112,25/09/2025,Mary Njeri,USB CABLE,Accessories,0,4.86,0.0,card, Nairobi,0,Mohamed
+SO-10113,,kevin omondi,Monitor,Electronics,3,147.7,443.1,cash, Nairobi,0,Lucy
+SO-10114,07/14/2025,KEVIN OMONDI,Wireless  Mouse,Electronics,two,22.15,22.15,Mpesa,Nakuru,15,Peter
+SO-10115,06/01/2025, Mercy Chebet,Backpack,,3,31.93,95.79,cash,NAIROBI,5%, brian 
+SO-10116,11/23/2025, Naomi Wambui, Backpack ,Accessories,1,35.33,35.33,card, Eldoret,0,Peter
+SO-10117,09/11/2025,Esther Wairimu,SMARTPHONE,Electronics,4,377.7,"$1,510.80",Bank,thika,5,David
+SO-10118,23-Feb-2025,SUSAN MUTUA,ink cartridge,Stationery,4,22.69,90.76,mpesa,kisumu,15,Janet
+SO-10119,10/05/2025,LILIAN ADHIAMBO,Wireless  Mouse,Electronics,4,KES 22,86.84, CASH ,NAKURU,0,Peter
+SO-10120,"November 12, 2025",LILIAN ADHIAMBO,Printer Paper,Stationery,4,6.99,27.96,Card, Eldoret,10,Janet
+SO-10121,06/04/2025,Brian Mwangi,Wireless Mouse,Electronics,2,16.86,33.72,bank transfer, Machakos,0,David
+SO-10122,24/04/2025,peter kariuki,SMARTPHONE,Electronics,two,469.38,2346.9,cash,Machakos ,0,Mohamed
+SO-10123,01/06/2025,grace wanjiku,Printer Paper, Stationery ,1,6.12,6.12,,ELDORET,0,Brian
+SO-10124,28-Jul-2025,,CABINET,Furniture,3,127.46,382.38,,Kisumu,0,Peter
+SO-10125,not available,Kevin Omondi,Wireless mouse ,Electronics,1,17.29,17.29,Mpesa,Naivasha,10,Mohamed
+SO-10126,02/07/2025,PETER KARIUKI,A4 paper,Stationery,3,,17.91,BANK,ELDORET,5,Lucy
+SO-10127,24/05/2025,Naomi Wambui,Backpack,,1,34.41,34.41,Card,naivasha,0,Anne
+SO-10128,11/11/2025,Mary Njeri,headphones,Electronics,4,$57.48,$229.92,Card, Eldoret,5,Janet
+SO-10129,"May 15, 2025", Naomi Wambui,WATER BOTTLE,Accessories,2,price missing,22.36,card,KISUMU,10,David
+SO-10130,12-Dec-2025,naomi wambui,SmartPhone ,,1,363.58,363.58,Bank, Nakuru,0,Peter
+SO-10131,"March 15, 2025",Naomi Wambui , Notebook ,Stationery,3,2.14,6.42,bank transfer,mombasa,15, peter 
+SO-10132,25-Sep-2025,james mbugua,Head phones,Electronics,2,59.42,118.84,Cash,Nairobi,0,David
+SO-10133,21-Mar-2025, James Mbugua,Desk,Furniture,4,209.6,838.4,Bank,Kisumu,10,Brian
+SO-10134,2025-07-19,Mercy Chebet, laptop,Electronics,1,931.25,931.25,M pesa, Machakos,0,Janet
+SO-10135,2025-05-03,Peter Kariuki,LAPTOP,Electronics,3,819.23,2457.69,,KISUMU,0,Mohamed
+SO-10136,10/22/2025,lilian adhiambo,Chair,Furniture,4,109.61,438.44,Bank,Nakuru,5,Anne
+SO-10137,"April 22, 2025",victor onyango,DESK,Furniture,1,248.75,,BANK,nairobi,0,Brian
+SO-10138,24-May-2025,BRIAN MWANGI, USB Cable , Accessories ,2,,8.08,BANK,Naivasha,0,Mohamed
+SO-10139,06-Jul-2025,KEVIN OMONDI,NOTEBOOK,Stationery,5,,14.65,mpesa,MACHAKOS,10,Anne
+SO-10140,2025-09-01,DANIEL KIPTOO,INK,Stationery,2,23.78,47.56,cash, Nakuru,0,Mohamed
+SO-10141,10/02/2025, Naomi Wambui,Notebook,Stationery,2,3.09,6.18, CASH ,MOMBASA,5,Lucy
+SO-10142,13/11/2025,Daniel Kiptoo ,SMARTPHONE,Electronics,1,501.54,501.54, CASH ,Thika ,15,Janet
+SO-10143,04/10/2025,DANIEL KIPTOO, Desk ,furniture,3,223.45,670.35,mpesa,THIKA,5,Janet
+SO-10144,10-Feb-2025, Samuel Maina,KEYBOARD,Electronics,5,27.04,$135.20,Cash,NAIROBI,0,Lucy
+SO-10145,10/09/2025, Mercy Chebet,Wireless Mouse,Electronics,5,16.25,81.25,bank transfer,Nakuru,0,Anne
+SO-10146,12/15/2025,Brian Mwangi,Paper,Stationery,2,,14.88,Cash,Machakos,0,David
+SO-10147,01/31/2025, Grace Wanjiku,Desk,Furniture,4,236.4,945.6, CASH ,Eldoret,0,Peter
+SO-10148,06/01/2025,NAOMI WAMBUI,MOUSE,Electronics,2,22.88,45.76,cash,Nairobi ,0,Anne
+SO-10149,03-Dec-2025,faith achieng,Bag, Accessories ,8,35.27,282.16,mpesa,Nairobi ,0,Anne
+SO-10150,"April 09, 2025",mary njeri,notebook,Stationery,3,2.23,6.69,mpesa,Eldoret,5,Janet
+SO-10151,"July 12, 2025",paul ochieng,water bottle,Accessories,3,9.22,27.66,Mpesa,nairobi,0,Brian
+SO-10152,20-Oct-2025,Brian Mwangi ,Office Chair,Furniture,4,111.57,446.28,BANK,Kisumu ,10,Janet
+SO-10153,"October 04, 2025", John Kamau,LAPTOP,Electronics,4,989.87,3959.48,Bank, Mombasa,0,David
+SO-10154,2025-05-05,victor onyango,water bottle,Accessories,,9.23,$18.46,BANK, Eldoret,15,Anne
+SO-10155,01/08/2025,paul ochieng,Wireless mouse ,Electronics,3,23.07,69.21,Bank, Nairobi,0,Janet
+SO-10156,01/10/2025,John Kamau ,Ink Cartridge,Stationery,3,27.21,81.63,M pesa,Nakuru ,10,Mohamed
+SO-10157,10/12/2025,Esther Wairimu,Ink Cartridge,Stationery,3,20.04,60.12,BANK, Machakos,5,David
+SO-10158,"February 04, 2025", Mary Njeri,Wireless mouse ,Electronics,6,22.63,135.78,card,Naivasha ,0,Anne
+SO-10159,08/29/2025,Mercy Chebet, Water Bottle ,accessories,-2,10.63,-21.26,Card,nairobi,5,Janet
+SO-10160,2025-09-24,Brian Mwangi,Headphones,Electronics,1,50.93,50.93, CASH , Thika,10,Janet
+SO-10161,13/01/2025,John Kamau, Desk ,Furniture,4,237.82,951.28,Cash,ELDORET,15,David
+SO-10162,08-Jun-2025,KEVIN OMONDI,NOTEBOOK,,-2,2.13,-4.26,mpesa,Naivasha,0,Janet
+SO-10163,11/05/2025, Grace Wanjiku,Laptop ,Electronics,4,877.31,3509.24,mpesa,Machakos,15,Lucy
+SO-10164,"February 25, 2025",GRACE WANJIKU,Backpack,Accessories,2,42.43,84.86,Bank,,0,Janet
+SO-10165,01/24/2025,,Note book,Stationery,,2.81,5.62,M-Pesa, Mombasa,15,Mohamed
+SO-10166,09/24/2025,LILIAN ADHIAMBO,Filing Cabinet,Furniture,6,125.06,750.36,Bank,nairobi,0,Lucy
+SO-10167,2025-03-31,John Kamau,WATER BOTTLE,accessories,3,10.86,32.58,Bank,Eldoret ,10,Anne
+SO-10168,2025-08-28,,SMARTPHONE,Electronics,1,469.75,469.75,card, Nakuru,0,Mohamed
+SO-10169,2025-12-12,Esther Wairimu ,Lap top,Electronics,4,789.87,3159.48,Bank,Thika ,15,David
+SO-10170,05/13/2025,Victor Onyango, Filing Cabinet ,Furniture,1,139.62,139.62,card,Thika,0,Lucy
+SO-10171,09-Aug-2025, Victor Onyango, Ink Cartridge ,Stationery,3,23.58,70.74,M-Pesa, Nairobi,0,Janet
+SO-10172,"August 20, 2025",paul ochieng,headphones,Electronics,6,,410.22,Credit Card,,10,Peter
+SO-10111,07/21/2025,Paul Ochieng, Monitor ,Electronics,2,199.84,399.68,cash,THIKA,15,David
+SO-10174,07/16/2025,Amina Otieno,Printer Ink,Stationery,2,23.7,47.4,bank transfer, Machakos,10,Janet
+SO-10175,10/24/2025, James Mbugua, Headphones ,Electronics,4,$53.11,212.44,Cash,naivasha,0,Janet
+SO-10176,2025-09-16,KEVIN OMONDI,smart phone,Electronics,3,419.12,"$1,257.36",cash, Naivasha,0,Lucy
+SO-10177,"April 18, 2025",naomi wambui,printer paper,Stationery,3,5.66,16.98,Credit Card,nairobi,10,Lucy
+SO-10178,05/19/2025,Lilian Adhiambo ,OFFICE CHAIR,Furniture,3,price missing,318.09,card,,0,Peter
+SO-10179,"February 14, 2025",naomi wambui,Smartphone,Electronics,2,512.01,1024.02,Debit Card, Nairobi,0,David
+SO-10180,"March 15, 2025",naomi wambui,Printer Paper, Stationery ,,KES 6,6.34,Cash,MACHAKOS,5,Peter
+SO-10181,"March 04, 2025",susan mutua,Note book,Stationery,1,2.58,2.58,M pesa,MACHAKOS,15,Anne
+SO-10182,08-Sep-2025,Peter Kariuki ,backpack,Accessories,1,34.41,34.41,cash,Mombasa ,0,Anne
+SO-10183,2025-11-20,grace wanjiku, laptop,Electronics,1,996.01,996.01,BANK, Kisumu,10,Mohamed
+SO-10184,11/10/2025,Brian Mwangi,MONITOR,Electronics,,195.27,195.27,card,THIKA,0,David
+SO-10185,,Faith Achieng,SMARTPHONE,Electronics,6,462.25,2773.5,Cash, Eldoret,5,Peter
+SO-10186,01/04/2025,Grace Wanjiku ,Laptop ,Electronics,2,759.95,1519.9,Debit Card,Naivasha ,5,David
+SO-10187,2025-03-07,kevin omondi,KEYBOARD,Electronics,1,34.47,34.47,M-Pesa,,5,Mohamed
+SO-10188,"March 18, 2025",Brian Mwangi, Filing Cabinet , Furniture ,3,,448.47,M pesa,NAIROBI,0,Brian
+SO-10117,27-Dec-2025,Naomi Wambui,printer paper,Stationery,6,5.75,34.5,M pesa, Nairobi,0,Mohamed
+SO-10190,30/12/2025,James Mbugua , smartphone,Electronics,8,416.26,3330.08,Bank,Machakos ,5,Janet
+SO-10191,2025-08-23,PETER KARIUKI,smart phone,,1,KES 391,391.32,Debit Card,NAIROBI,0%,Peter
+SO-10192,"July 30, 2025",SUSAN MUTUA,HEADPHONES,Electronics,2,64.11,128.22, CASH , Nakuru,0,Janet
+SO-10193,"June 12, 2025", Mary Njeri,Smartphone,Electronics,1,$377.41,377.41,,Machakos ,0,Mohamed
+SO-10194,17-Oct-2025,MERCY CHEBET,backpack,Accessories,2,29.65,$59.30,mpesa,Mombasa,5,Brian
+SO-10195,23/07/2025,Daniel Kiptoo ,HEADPHONES,Electronics,6,68.59,411.54,cash,Nakuru ,10,Brian
+SO-10196,01/08/2025,kevin omondi,NOTEBOOK,Stationery,5,2.86,14.3,card,MACHAKOS,15,Mohamed
+SO-10197,25-Oct-2025,Naomi Wambui,BACK PACK,Accessories,-2,33.25,-66.5,mpesa,Nairobi ,15,Peter
+SO-10198,05/19/2025,,DESK,Furniture,2,197.07,394.14,cash,Nairobi ,0,Mohamed
+SO-10199,09/25/2025,Kevin Omondi, Printer Paper ,Stationery,1,$6.98,6.98,bank transfer,naivasha,0,Mohamed
+SO-10200,05/11/2025,Victor Onyango,USB Cable,Accessories,8,5.14,32.16,,MOMBASA,10,Janet
+SO-10201,01-Jul-2025,esther wairimu,smart phone,Electronics,1,363.82,363.82,card,thika,0,Janet
+SO-10111,22-Jul-2025,Kevin Omondi,Printer Paper,Stationery,8,5.91,47.28,card,Thika,15,Lucy
+SO-10203,03/04/2025,,Printer Paper,Stationery,1,5.83,5.83,mpesa,ELDORET,10,Anne
+SO-10204,08/19/2025,,SmartPhone ,Electronics,4,438.89,1755.56,Debit Card,naivasha,10,Mohamed
+SO-10012,"June 28, 2025", Susan Mutua,Wireless mouse ,Electronics,1,16.35,$16.35,M pesa,NAIVASHA,5, brian 
+SO-10206,"June 15, 2025", Victor Onyango,Bag,Accessories,2,35.66,$71.32,Mpesa,Kisumu ,0,Brian
+SO-10207,01-Sep-2025, Naomi Wambui, USB Cable ,Accessories,2,5.03,10.06,M-Pesa,Machakos ,5,Anne
+SO-10208,03/19/2025, Brian Mwangi,wireless mouse,Electronics,1,$16.83,16.83,Debit Card,nairobi,0,Peter
+SO-10209,2025-09-06,Susan Mutua,Headphones,Electronics,2,62.68,125.36,card,Mombasa,0,Peter
+SO-10210,05/08/2025,Peter Kariuki,monitor,Electronics,2,179.7,,, Nairobi,15,Mohamed
+SO-10211,01/10/2025,Esther Wairimu,Filing Cabinet,Furniture,4,148.7,594.8,Bank,ELDORET,0,Brian
+SO-10212,17-Jun-2025,naomi wambui, Monitor ,Electronics,2,146.1,292.2,M-Pesa, Mombasa,15,Mohamed
+SO-10213,"July 13, 2025",LILIAN ADHIAMBO,MOUSE,Electronics,1,18.9,18.9,M-Pesa,MACHAKOS,15,Peter
+SO-10214,08-Mar-2025,PETER KARIUKI,Paper,Stationery,1,5.7,5.7,Debit Card, Naivasha,0,David
+SO-10215,,Mercy Chebet , Backpack ,Accessories,10,35.75,357.5, CASH ,nakuru,5,Brian
+SO-10216,12/08/2025,Kevin Omondi ,WATER BOTTLE,Accessories,1,8.7,8.7,cash,Mombasa ,0,Peter
+SO-10217,"December 06, 2025",Amina Otieno,Chair,Furniture,4,129.09,516.36,M pesa,nakuru,0,Brian
+SO-10218,08/03/2025,PETER KARIUKI, Monitor ,,1,147.39,147.39,M pesa,Nakuru ,5,Janet
+SO-10219,20/09/2025,Mercy Chebet,SMARTPHONE,Electronics,2,443.24,886.48,M-Pesa,Machakos,0,David
+SO-10220,2025-02-09,esther wairimu,Laptop ,Electronics,2,947.44,1894.88,M pesa,NAKURU,0,Brian
+SO-10221,2025-02-30, Paul Ochieng, Notebook ,Stationery,3,2.8,$5.42,Card, Kisumu,0,Janet
+SO-10222,26/08/2025,MARY NJERI,SMARTPHONE,Electronics,1,496.35,496.35,Bank, Nakuru,5,Brian
+SO-10223,2025-04-29,Susan Mutua,Printer Ink,Stationery,1,22.54,22.54,BANK,Thika ,0,Lucy
+SO-10224,30/08/2025,GRACE WANJIKU,MONITOR,Electronics,1,$149.40,245.79,,Nairobi ,0,David
+SO-10225,"January 24, 2025", Victor Onyango,USB CABLE,Accessories,8,5.58,44.64,Card,Kisumu,15,Janet
+SO-10226,2025-03-12, Esther Wairimu,DESK,,5,200.85,1004.25,Debit Card,THIKA,10,Anne
+SO-10227,2025-02-05,MARY NJERI, Monitor ,electronics,8,198.72,1589.76,Credit Card,Nairobi,10,Lucy
+SO-10228,13-Nov-2025, Naomi Wambui, Water Bottle , Accessories ,2,11.84,23.68,Mpesa,Nakuru ,10,Mohamed
+SO-10229,2025-11-30,Amina Otieno,Smartphone,Electronics,3,457.05,1371.15,Credit Card,kisumu,0,Lucy
+SO-10230,08-Mar-2025,VICTOR ONYANGO,Lap top,Electronics,2,1039.05,2078.1,BANK, Kisumu,0,Mohamed
+SO-10231,2025-02-26,JAMES MBUGUA,Printer Ink,Stationery,3,19.13,57.39,Debit Card,Nakuru ,0,Janet
+SO-10232,22-Nov-2025,Kevin Omondi ,Wireless  Mouse,Electronics,2,22.81,45.62,mpesa,Naivasha,10,Brian
+SO-10233,"March 03, 2025",JOHN KAMAU,Water Bottle,Accessories,5,$11.35,56.75,card,MOMBASA,0,Anne
+SO-10234,"January 31, 2025",brian mwangi,headphones,Electronics,2,52.02,104.04,cash,THIKA,0,Janet
+SO-10235,"June 05, 2025",NAOMI WAMBUI,headphones,Electronics,1,$58.96,58.96,,Machakos,0,Mohamed
+SO-10236,2025-05-25, Brian Mwangi, Ink Cartridge ,Stationery,3,27.13,81.39,Credit Card, Naivasha,15,Brian
+SO-10237,"July 31, 2025",Esther Wairimu,headphones,Electronics,1,54.52,,M-Pesa,kisumu,0,Janet
+SO-10238,11/17/2025, Mercy Chebet, smartphone,,,522.36,1567.08,Mpesa,Nairobi ,15,Brian
+SO-10239,2025-04-09, James Mbugua,MONITOR, Electronics ,2,156.67,313.34,Cash,THIKA,0%,David
+SO-10240,26-Apr-2025,John Kamau,USB Cable,Accessories,3,4.43,12.41,Mpesa,MOMBASA,10,Anne
+SO-10241,2025-03-07, Peter Kariuki,Monitor,Electronics,1,162.31,162.31,M pesa,NAIROBI,0,Anne
+SO-10242,21/10/2025, Esther Wairimu,usb cable,Accessories,1,5.0,5.0,mpesa,Mombasa ,10,Anne
+SO-10243,02/05/2025, Victor Onyango,keyboard,Electronics,10,price missing,288.9,Bank,ELDORET,5,Anne
+SO-10244,28/02/2025,Lilian Adhiambo ,Laptop ,Electronics,2,1010.66,2021.32,cash, Kisumu,0,David
+SO-10245,2025-12-31,KEVIN OMONDI,Bag,Accessories,3,37.28,171.6,M-Pesa,Mombasa,15,Lucy
+SO-10246,"September 13, 2025",daniel kiptoo,WATER BOTTLE,Accessories,3,8.86,26.58,card, Mombasa,0,Brian
+SO-10247,19-Aug-2025, Mercy Chebet, Desk ,Furniture,3,221.57,365.43,card,nakuru,10,Peter
+SO-10248,06/03/2025,ESTHER WAIRIMU,Office Chair, Furniture ,4,108.22,432.88,cash,kisumu,15,Peter
+SO-10249,2025-06-06,Daniel Kiptoo,backpack,Accessories,,39.58,197.9,Debit Card,Thika,5,Brian
+SO-10250,2025-03-29, Victor Onyango,Office Chair,,1,price missing,111.14, CASH ,Machakos,5,David
+SO-10251,"March 23, 2025",John Kamau,Printer Ink, Stationery ,1,23.33,23.33,Bank,Nakuru ,0,Brian
+SO-10252,"December 24, 2025",Brian Mwangi,filing cabinet,Furniture,2,135.85,173.02,card,nairobi,0,Lucy
+SO-10253,,Grace Wanjiku ,ink cartridge,Stationery,2,22.55,45.1, CASH ,Nairobi,0,Janet
+SO-10254,2025-12-23,naomi wambui, Keyboard ,Electronics,2,26.06,27.05,cash,Kisumu,0,Mohamed
+SO-10255,05-Oct-2025,john kamau,backpack,accessories,-1,39.99,-39.99,mpesa,NAIVASHA,0,Janet
+SO-10256,20/06/2025,Susan Mutua,usb cable, Accessories ,6,KES 5,42.19,Card, Nairobi,5,David
+SO-10257,08/16/2025,Brian Mwangi, Monitor ,Electronics,1,170.52,170.52,M-Pesa,Nairobi ,0,David
+SO-10258,09/10/2025,Paul Ochieng ,Wireless  Mouse,Electronics,1,17.74,17.74,bank transfer,,5,Mohamed
+SO-10259,12-May-2025, Daniel Kiptoo,monitor,Electronics,two,191.15,191.15,Mpesa,nairobi,0,David
+SO-10260,18-Sep-2025,brian mwangi,USB CABLE,Accessories,1,5.08,5.08,Cash,Mombasa,5,Anne
+SO-10261,08/07/2025, James Mbugua,notebook,Stationery,6,2.9,17.4,Cash,THIKA,15,David
+SO-10262,"April 04, 2025",john kamau, Keyboard ,,1,28.38,28.38,Mpesa,MACHAKOS,0%,Mohamed
+SO-10022,2025-09-25,Faith Achieng ,smart phone,Electronics,2,515.09,1030.18,Bank, Mombasa,0,Janet
+SO-10264,18-Dec-2025,Amina Otieno, Printer Paper , Stationery ,2,6.17,12.34,BANK,MOMBASA,0,Peter
+SO-10265,17/01/2025,VICTOR ONYANGO, Ink Cartridge ,Stationery,8,20.2,275.97,Bank,Machakos,15,Brian
+SO-10266,"April 25, 2025",naomi wambui,USB CABLE,Accessories,4,4.25,17.0, CASH ,Eldoret ,0,David
+SO-10267,14/12/2025, John Kamau,DESK,,5,196.89,984.45,mpesa,mombasa,15,David
+SO-10268,20/06/2025, John Kamau,Notebook,,6,3.11,18.66,Debit Card, Nakuru,0,Anne
+SO-10269,12/30/2025,kevin omondi,Backpack,Accessories,5,40.54,202.7,Credit Card,KISUMU,0,Brian
+SO-10270,2025-05-06, Peter Kariuki,Screen,Electronics,4,191.35,765.4,mpesa,naivasha,10,Anne
+SO-10271,"June 02, 2025", James Mbugua,Paper,stationery,3,6.35,19.05,Mpesa,Nairobi,0,David
+SO-10272,2025-02-13,James Mbugua ,Office Chair,Furniture,1,122.32,122.32,M pesa,Nakuru,0,David
+SO-10273,"March 07, 2025", Faith Achieng,DESK,Furniture,2,184.43,368.86,Debit Card,Eldoret,5,David
+SO-10274,2025-07-28,susan mutua, smartphone,Electronics,1,488.5,488.5,card, Naivasha,0,Lucy
+SO-10275,"October 10, 2025",Samuel Maina, Headphones ,,3,$62.93,188.79,Mpesa,Thika ,0,Mohamed
+SO-10276,2025-06-06,Susan Mutua,monitor,Electronics,1,KES 195,195.49,M-Pesa,Machakos ,5%,David
+SO-10277,"December 26, 2025",Naomi Wambui ,Screen,Electronics,3,192.44,577.32,Credit Card,ELDORET,0,Peter
+SO-10278,2025-04-20,john kamau,OFFICE CHAIR,Furniture,6,$100.39,602.34,Bank,,5,Brian
+SO-10279,04/01/2025,Mercy Chebet,File Cabinet,Furniture,5,132.64,663.2,Bank,nairobi,0,Mohamed
+SO-10280,16-Jun-2025,Daniel Kiptoo ,printer paper,Stationery,0,5.92,0.0,mpesa,nakuru,0,Peter
+SO-10281,"December 25, 2025",Samuel Maina,USB Cable,Accessories,,4.18,8.36,Debit Card,Nakuru ,0,Lucy
+SO-10282,2025-01-01,PETER KARIUKI,Wireless Mouse,Electronics,8,15.83,126.64,M pesa,naivasha,0,Anne
+SO-10283,09-Apr-2025,James Mbugua ,filing cabinet,Furniture,3,164.52,493.56,Debit Card,THIKA,10,Mohamed
+SO-10284,01/02/2025,victor onyango,Laptop ,Electronics,3,$792.85,,bank transfer,machakos,10,Mohamed
+SO-10285,"January 24, 2025", Kevin Omondi,wireless mouse,Electronics,1,16.58,16.58,Mpesa, Nairobi,0,Mohamed
+SO-10286,24-Feb-2025,Naomi Wambui, Water Bottle ,Accessories,2,8.67,17.34,Card,KISUMU,0,Peter
+SO-10287,06-Feb-2025,ESTHER WAIRIMU,smart phone,Electronics,3,485.26,,Cash,MOMBASA,0,David
+SO-10288,06/07/2025,James Mbugua ,printer paper,Stationery,1,KES 5,5.44,M pesa,mombasa,0,Mohamed
+SO-10289,2025-02-13,james mbugua,SMARTPHONE,Electronics,4,402.54,1610.16,bank transfer,Eldoret,5,Lucy
+SO-10290,2025-03-16,Daniel Kiptoo ,NOTEBOOK,Stationery,3,3.05,9.15,mpesa,Kisumu ,0, peter 
+SO-10291,01/31/2025,kevin omondi,Wireless Mouse,Electronics,6,16.74,100.44,cash, Naivasha,0,David
+SO-10292,18/03/2025,james mbugua,Printer Ink,Stationery,5,$26.45,,BANK,Thika ,0,Janet
+SO-10293,25-Sep-2025,john kamau,Office Chair,,2,101.3,$202.60,Credit Card,kisumu,0,Peter
+SO-10294,13/35/2025,Mary Njeri ,Wireless  Mouse,electronics,2,$21.57,,Credit Card,Thika,0,David
+SO-10295,"February 21, 2025",Samuel Maina, Notebook , Stationery ,1,3.08,3.08,Mpesa,ELDORET,0,Peter
+SO-10296,03/05/2025,Kevin Omondi ,Screen, Electronics ,4,193.29,966.04,M-Pesa,Machakos,5,Anne
+SO-10297,25-Jul-2025,KEVIN OMONDI,DESK,Furniture,1,$261.76,$261.76,bank transfer,,0,Lucy
+SO-10298,2025-12-09, James Mbugua,Printer Ink,Stationery,6,21.59,129.54,M-Pesa, Kisumu,0,Anne
+SO-10299,2025-04-20,victor onyango,Note book,Stationery,2,2.54,5.08,Card,THIKA,10,Janet
+SO-10300,"January 06, 2025",Brian Mwangi ,Bag,Accessories,5,29.09,145.45,M-Pesa, Mombasa,15,David
+SO-10301,"March 27, 2025",Mary Njeri , Monitor ,electronics,-2,180.76,-361.52, CASH , Eldoret,10,Mohamed
+SO-10302,"December 26, 2025",grace wanjiku,NOTEBOOK,Stationery,3,3.05,9.15,Debit Card,Machakos,0,Lucy
+SO-10303,01/04/2025,Faith Achieng ,Cable,Accessories,2,3.85,7.7,Card,Thika,15,Brian
+SO-10304,07/26/2025,grace wanjiku,notebook,Stationery,2,price missing,4.56,cash,NAIROBI,0,Peter
+SO-10305,02/06/2025, Daniel Kiptoo,filing cabinet,Furniture,3,149.88,449.64,Debit Card,NAIROBI,5,Janet
+SO-10306,24/03/2025,Naomi Wambui ,Head phones,electronics,10,58.77,311.45,cash,NAIROBI,0,David
+SO-10307,"December 29, 2025", Mercy Chebet,SMARTPHONE,Electronics,1,374.29,374.29,card,Naivasha ,5,Mohamed
+SO-10308,"January 18, 2025",samuel maina,printer paper,Stationery,1,$5.96,5.96,Credit Card,ELDORET,10,Brian
+SO-10309,2025-04-22,Victor Onyango,key board,Electronics,2,29.38,58.76,M pesa,NAIVASHA,5,Lucy
+SO-10310,2025-06-22, Esther Wairimu,Water Bottle,Accessories,3,10.72,32.16,Cash,Eldoret,15,David
+SO-10311,2025-01-03,Grace Wanjiku , Ink Cartridge ,Stationery,5,23.83,119.15,mpesa,NAIVASHA,5,Janet
+SO-10312,2025-12-31,FAITH ACHIENG,USB CABLE,Accessories,two,4.21,42.1,card,Mombasa ,0,Mohamed
+SO-10313,14-Apr-2025,MARY NJERI, Backpack ,Accessories,,35.17,70.34,Debit Card,machakos,5,Janet
+SO-10314,07-Apr-2025,samuel maina,KEYBOARD,Electronics,8,$26.78,214.24,Debit Card,Kisumu ,15,Peter
+SO-10315,2025-05-28,Victor Onyango , Monitor ,Electronics,1,165.13,165.13,Cash,Machakos,5,Anne
+SO-10316,"September 26, 2025",grace wanjiku,office chair,Furniture,2,118.85,237.7,card,NAIROBI,5,David
+SO-10296,04/07/2025, Daniel Kiptoo,Screen,Electronics,6,152.98,917.88,Credit Card,mombasa,5,Mohamed
+SO-10318,27/08/2025,LILIAN ADHIAMBO,printer paper,Stationery,1,price missing,5.23,M pesa,Naivasha,0,Janet
+SO-10319,2025-04-23,VICTOR ONYANGO,SMARTPHONE,Electronics,2,471.06,942.12,Mpesa,Thika ,5,Anne
+SO-10320,12/17/2025, Esther Wairimu,Office Desk, Furniture ,4,244.58,$978.32,BANK,Thika,5,Lucy
+SO-10321,"June 20, 2025",MERCY CHEBET,Office Chair,Furniture,3,123.6,370.8,bank transfer,kisumu,0,Brian
+SO-10322,16-Sep-2025, Peter Kariuki,Printer Paper,Stationery,3,6.58,19.74,M-Pesa, Nakuru,10,Lucy
+SO-10323,06/08/2025,lilian adhiambo,Paper,stationery,4,price missing,23.8,Bank,machakos,15,Brian
+SO-10324,05/23/2025,naomi wambui,usb cable,Accessories,4,5.08,10.94,M-Pesa,Machakos,0,Janet
+SO-10325,16-Jul-2025,faith achieng,filing cabinet,Furniture,3,163.78,491.34, CASH , Machakos,0,Janet
+SO-10072,04-Jul-2025, Susan Mutua,Filing Cabinet,Furniture,3,143.67,431.01,bank transfer,MOMBASA,0,Anne
+SO-10327,07/19/2025,PETER KARIUKI,CABINET,Furniture,3,129.68,389.04, CASH ,ELDORET,15,Lucy
+SO-10328,2025-12-26, Esther Wairimu, Filing Cabinet ,Furniture,8,152.69,"$1,221.52",,kisumu,5,Brian
+SO-10329,09-Aug-2025,Kevin Omondi,notebook,Stationery,2,2.35,$4.70,Bank, Nairobi,0,Mohamed
+SO-10330,"March 08, 2025",Naomi Wambui ,KEYBOARD,Electronics,4,31.79,127.16,Cash,THIKA,10,David
+SO-10331,2025-04-18, Kevin Omondi,Chair,Furniture,-1,111.57,-111.28,M pesa, Nairobi,0,Anne
+SO-10332,30/10/2025,Samuel Maina ,DESK,Furniture,1,235.45,235.45,Bank,Nakuru,0,Mohamed
+SO-10333,"June 22, 2025",DANIEL KIPTOO,WATER BOTTLE,Accessories,1,KES 11,6.19,Debit Card,Mombasa,10,Lucy
+SO-10334,11/09/2025,Samuel Maina ,OFFICE CHAIR,Furniture,3,108.24,324.72,Card,Nairobi ,0,Mohamed
+SO-10335,06-Feb-2025,SUSAN MUTUA,Head phones,Electronics,2,54.85,109.7,bank transfer,eldoret,5,Janet
+SO-10336,09/02/2025,Naomi Wambui,Headphones,Electronics,3,56.45,169.35,Bank,Nakuru,5,Brian
+SO-10337,28-Apr-2025,KEVIN OMONDI, Printer Paper ,Stationery,4,5.38,21.52, CASH ,NAKURU,15,David
+SO-10338,07/02/2025,Daniel Kiptoo , laptop,Electronics,4,923.6,3694.4,BANK,Machakos,15,Peter
+SO-10339,"October 31, 2025", Daniel Kiptoo,Filing Cabinet,Furniture,5,153.28,766.4,Bank, Kisumu,0,Anne
+SO-10340,07-Sep-2025, Faith Achieng,OFFICE CHAIR,Furniture,1,99.01,$156.66,Card,NAIVASHA,5,Mohamed
+SO-10341,16-Aug-2025,kevin omondi,Filing Cabinet,Furniture,1,152.66,152.66,Bank,Eldoret,10,Anne
+SO-10342,28-Oct-2025,John Kamau,keyboard,Electronics,2,KES 33,81.83,card,naivasha,0,David
+SO-10343,09-Dec-2025,SAMUEL MAINA,CABINET,Furniture,6,142.12,852.72,M-Pesa,MACHAKOS,15,Brian
+SO-10344,10/15/2025,Esther Wairimu,Notebook,Stationery,3,2.57,7.71,,NAIROBI,0,Mohamed
+SO-10345,23/09/2025,Mary Njeri,Headphones,Electronics,1,$52.22,52.22,bank transfer,Kisumu,0,David
+SO-10346,02-Dec-2025,Faith Achieng ,Printer Ink,,,25.24,75.72,Debit Card,NAIROBI,5,Janet
+SO-10347,24-Apr-2025,Victor Onyango ,Notebook,stationery,3,2.23,6.69,bank transfer,Mombasa,0,Brian
+SO-10348,"September 25, 2025", Mercy Chebet,Bag,Accessories,,38.29,76.58,BANK,Mombasa,5, peter 
+SO-10349,12-Apr-2025,Esther Wairimu ,smart phone,Electronics,two,376.75,2260.5,card, Kisumu,15,Lucy
+SO-10350,"March 26, 2025",Susan Mutua,filing cabinet,Furniture,2,$142.45,284.9,Card,Nairobi,0,Lucy
+SO-10351,"May 11, 2025",Brian Mwangi ,Bag,Accessories,3,34.11,102.33,Cash, Kisumu,10, peter 
+SO-10352,19-Sep-2025, Peter Kariuki, laptop,Electronics,2,902.93,1805.86,M-Pesa,NAKURU,10,David
+SO-10353,06/08/2025,Mary Njeri ,A4 paper, Stationery ,two,5.84,$11.68,card,Thika,15,Anne
+SO-10354,08-Nov-2025,naomi wambui,Printer Ink,stationery,1,26.36,$26.36,cash,nakuru,0,Mohamed
+SO-10355,10/28/2025,ESTHER WAIRIMU,desk,Furniture,4,182.24,728.96,cash,NAIVASHA,0,Anne
+SO-10356,"June 12, 2025",MARY NJERI,smart phone,Electronics,4,508.45,2033.8,Card,nakuru,0,Lucy
+SO-10357,"June 28, 2025",MARY NJERI,BACK PACK,Accessories,1,39.73,39.73,M-Pesa,mombasa,15,Brian
+SO-10358,01/18/2025,AMINA OTIENO, Headphones ,Electronics,1,63.29,63.29,Mpesa,Thika,0,Brian
+SO-10359,"July 25, 2025", Peter Kariuki,Chair,Furniture,10,141.91,, CASH ,KISUMU,0,Lucy
+SO-10360,2025-07-11,Mercy Chebet, Headphones ,Electronics,2,55.28,110.56,mpesa,MACHAKOS,10%,Brian
+SO-10361,2025-09-14,Brian Mwangi ,DESK,Furniture,2,202.44,404.88,M-Pesa,eldoret,0, peter 
+SO-10362,, Naomi Wambui, Backpack ,Accessories,2,35.02,70.04,Debit Card,Mombasa,0,Mohamed
+SO-10363,2025-08-11,mercy chebet,Screen,,3,$185.08,555.24,card, Naivasha,15%,Janet
+SO-10364,06/03/2025,Peter Kariuki,Water Bottle,Accessories,6,8.23,49.38,Credit Card,Nakuru ,0,Janet
+SO-10365,01/03/2025, Samuel Maina,Printer Ink,Stationery,2,25.27,50.54,Cash, Mombasa,5,Mohamed
+SO-10366,2025-04-24,samuel maina,MONITOR,Electronics,two,157.8,315.6,Cash,NAIVASHA,15,Anne
+SO-10367,05/30/2025,Kevin Omondi ,DESK,Furniture,-2,198.22,-396.44, CASH ,Thika,0,Brian
+SO-10368,12/07/2025, John Kamau,Headphones,Electronics,2,58.47,116.94,,Kisumu ,10,Brian
+SO-10369,08/05/2025,GRACE WANJIKU,Office Desk,,3,194.71,584.13,cash, Kisumu,5,David
+SO-10370,11/06/2025,FAITH ACHIENG,Water Bottle,accessories,1,$11.35,11.35,bank transfer,Machakos ,5,Mohamed
+SO-10371,06-Jul-2025, Naomi Wambui,Monitor,Electronics,4,159.45,637.8,Bank,Nakuru,0,Peter
+SO-10372,19/01/2025, John Kamau,Chair,Furniture,4,128.72,514.88,Mpesa,,0,Brian
+SO-10373,26/11/2025,JAMES MBUGUA,Wireless mouse ,Electronics,,22.73,68.19,M-Pesa,Nairobi,10,Mohamed
+SO-10374,2025-09-17, James Mbugua,SMARTPHONE,Electronics,1,466.34,466.34,BANK, Mombasa,0,Peter
+SO-10375,2025-06-13,Grace Wanjiku,Water Bottle,Accessories,-2,11.44,$-22.88,bank transfer,nakuru,0,Mohamed
+SO-10376,05/08/2025,Peter Kariuki , Ink Cartridge ,Stationery,1,20.27,20.27,cash, Kisumu,0,Anne
+SO-10377,11/12/2025,Esther Wairimu,key board,Electronics,8,32.53,260.24,Bank,Nakuru ,,Lucy
+SO-10378,,John Kamau,headphones,Electronics,2,51.14,102.28,M-Pesa,nairobi,5,Lucy
+SO-10379,2025-01-31, James Mbugua,Bag,Accessories,4,30.96,123.84,mpesa,NAIROBI,0,Janet
+SO-10380,20/04/2025,DANIEL KIPTOO,File Cabinet,Furniture,-1,170.0,-170.0,BANK,Machakos ,10,Anne
+SO-10381,30/09/2025,GRACE WANJIKU,USB Cable,Accessories,1,5.43,5.43,Debit Card,Thika,0,Anne
+SO-10382,10/27/2025,John Kamau,office chair,Furniture,6,$106.10,636.6,cash,Eldoret,15,Lucy
+SO-10383,2025-07-01,PAUL OCHIENG,filing cabinet,furniture,6,148.69,892.14, CASH ,mombasa,15,Mohamed
+SO-10384,04-Jul-2025,, smartphone,Electronics,1,515.92,,card,Eldoret,,Brian
+SO-10385,"February 01, 2025",Naomi Wambui ,USB Cable,Accessories,1,5.03,5.03,Mpesa,NAIROBI,5%,Peter
+SO-10386,"November 03, 2025",Susan Mutua ,Bottle,Accessories,3,8.59,25.77,Mpesa,MOMBASA,15,David
+SO-10387,2025-12-04,PETER KARIUKI,wireless mouse,Electronics,4,19.57,78.28,Cash,Eldoret ,,Janet
+SO-10388,2025-06-15,Susan Mutua ,MOUSE,Electronics,12,21.24,254.88,M-Pesa,ELDORET,0,Janet
+SO-10389,2025-08-23,KEVIN OMONDI,smart phone,Electronics,1,515.13,748.71,BANK, Nairobi,0,Brian
+SO-10390,"November 22, 2025",Kevin Omondi ,headphones,Electronics,1,58.23,58.23,Card,Naivasha ,0,David
+SO-10391,20/07/2025,Mary Njeri ,usb cable,Accessories,1,5.04,5.04,Mpesa, Thika,0,David
+SO-10392,2025-05-20,Grace Wanjiku ,CABINET,Furniture,6,128.39,770.34,Cash,nakuru,15,Brian
+SO-10393,2025-02-12,FAITH ACHIENG,OFFICE CHAIR,Furniture,12,123.77,1485.24,cash,Nakuru,15,Peter
+SO-10394,"August 24, 2025",ESTHER WAIRIMU, Desk ,Furniture,1,186.8,186.8,Card, Nairobi,15,Peter
+SO-10395,11/28/2025,mary njeri, Ink Cartridge ,Stationery,4,19.59,78.36,Credit Card, Thika,0,Anne
+SO-10396,"June 01, 2025",Victor Onyango , Water Bottle ,Accessories,4,9.42,37.68,Credit Card, Thika,0,Mohamed
+SO-10397,06/05/2025,,monitor,electronics,3,172.36,517.08,Credit Card,NAKURU,0,Mohamed
+SO-10398,14/06/2025,grace wanjiku,monitor,Electronics,2,181.92,$363.84,Mpesa,naivasha,0%,Lucy
+SO-10399,28/12/2025,Peter Kariuki, Desk ,Furniture,3,196.58,589.74,mpesa,naivasha,0,Peter
+SO-10400,"February 02, 2025",Mary Njeri , smartphone,Electronics,1,371.97,371.97,cash,KISUMU,0,Lucy
+SO-10401,23-Jun-2025,amina otieno,Headphones,,,$68.42,205.26,Credit Card,KISUMU,10,Mohamed
+SO-10402,"July 11, 2025",mary njeri,Wireless  Mouse,Electronics,8,22.64,181.12,Mpesa,Thika ,10,Anne
+SO-10403,14/03/2025,ESTHER WAIRIMU,KEYBOARD,,10,32.25,322.5,bank transfer,kisumu,0,Janet
+SO-10404,13-Jan-2025, Samuel Maina,SmartPhone ,Electronics,4,371.98,"$1,487.92",Cash,Nakuru ,0,Peter
+SO-10405,"April 02, 2025",john kamau, Water Bottle ,Accessories,1,8.13,6.61,Debit Card, Eldoret,5%,David
+SO-10406,"December 15, 2025",Peter Kariuki ,Office chair ,Furniture,4,139.2,556.8,Card,mombasa,5,David
+SO-10407,"May 26, 2025", Faith Achieng,Head phones,Electronics,8,68.65,549.2,Mpesa,Mombasa ,0,David
+SO-10408,08/01/2025,mary njeri,Laptop ,Electronics,1,788.58,788.58,Credit Card,Nairobi ,10%,Janet
+SO-10409,2025/31/11,lilian adhiambo,Desk,Furniture,,247.72,990.88,card,Thika ,0,David
+SO-10410,12/05/2025, Peter Kariuki,MOUSE,Electronics,1,22.69,22.69,Bank,Nakuru,0,Janet
+SO-10411,08-Oct-2025,Esther Wairimu,File Cabinet,Furniture,5,135.85,679.25,M pesa,NAIVASHA,15,David
+SO-10412,09/07/2025,james mbugua,keyboard,Electronics,-1,34.23,-44.85,Credit Card, Nakuru,10,David
+SO-10413,"March 23, 2025",Peter Kariuki,Bag,Accessories,1,,34.08, CASH ,NAIROBI,15,Anne
+SO-10414,03-Jun-2025,Victor Onyango,Wireless  Mouse,Electronics,5,20.33,101.65,Credit Card, Nairobi,15,Lucy
+SO-10415,2025-12-04,,Cable,Accessories,3,4.5,13.5,Card,nakuru,5,Janet
+SO-10416,12/01/2025,Brian Mwangi ,Filing Cabinet,,3,165.19,495.57,Credit Card,MOMBASA,0,Janet
+SO-10417,02-Jan-2025,BRIAN MWANGI,Monitor,Electronics,5,166.03,830.15,mpesa,kisumu,15,Peter
+SO-10418,"November 22, 2025",NAOMI WAMBUI,MOUSE,Electronics,3,$21.31,60.57,cash,,15,Peter
+SO-10419,2025-12-14,Susan Mutua, Headphones ,Electronics,4,$59.67,238.68,BANK,Thika,5,Peter
+SO-10420,12-Jun-2025,ESTHER WAIRIMU,ink cartridge,Stationery,,22.86,22.86,Mpesa,thika,0,Mohamed
+SO-10421,11/08/2025, Mercy Chebet, Desk ,furniture,2,214.54,429.08,, Eldoret,0,Peter
+SO-10422,"May 24, 2025",Victor Onyango ,File Cabinet,Furniture,10,,1707.9,cash,Thika ,15,Peter
+SO-10423,2025-07-06,Amina Otieno,monitor,Electronics,2,170.32,340.64,bank transfer,Nakuru,5,Mohamed
+SO-10424,30-Nov-2025, Kevin Omondi,Laptop,Electronics,2,928.72,1717.2,Debit Card,thika,5,Peter
+SO-10425,"January 21, 2025",KEVIN OMONDI, Backpack ,Accessories,1,33.76,35.15,cash, Thika,0,Janet
+SO-10426,2025-09-03,Kevin Omondi ,ink cartridge,Stationery,3,18.91,45.29,Credit Card,Kisumu,0,Janet
+SO-10427,18/07/2025,faith achieng,Office Desk,Furniture,2,221.49,442.98,Bank, Kisumu,0,Janet
+SO-10428,,AMINA OTIENO,INK,Stationery,4,25.33,101.32,Cash,Naivasha ,0,Mohamed
+SO-10429,01/28/2025,Esther Wairimu ,Wireless Mouse,Electronics,2,19.11,38.22,M-Pesa,mombasa,0,Janet
+SO-10430,2025-09-03, Brian Mwangi, Monitor ,electronics,,193.43,386.86,BANK, Thika,15%,Brian
+SO-10431,2025-04-29,daniel kiptoo,Screen,Electronics,2,158.19,316.38,mpesa,thika,0,Mohamed
+SO-10432,01/22/2025,Naomi Wambui,water bottle,Accessories,5,11.21,56.05,mpesa,Kisumu,15,Anne
+SO-10433,"July 22, 2025", Lilian Adhiambo,Office Desk,Furniture,3,$194.32,582.96,cash,Nakuru ,5,Janet
+SO-10434,01/16/2025,victor onyango,Laptop,Electronics,2,854.33,"$1,708.66",M-Pesa,MACHAKOS,0,Peter
+SO-10435,"December 19, 2025",victor onyango,SmartPhone ,,1,448.35,448.35,Cash,Naivasha,5,Anne
+SO-10436,17-Sep-2025,Peter Kariuki,Headphones,Electronics,1,66.6,66.6,M-Pesa,Eldoret ,15,Anne
+SO-10437,10/09/2025,Grace Wanjiku , Ink Cartridge ,Stationery,3,18.88,56.64,cash,eldoret,10,David
+SO-10438,07/12/2025,daniel kiptoo,backpack,Accessories,3,32.98,116.94,bank transfer,Nakuru,0,Lucy
+SO-10439,06/02/2025, Kevin Omondi, Water Bottle ,,3,10.94,34.84,M pesa, Eldoret,10,David
+SO-10440,27/11/2025, Mercy Chebet,Bottle,accessories,1,10.51,10.51,card,Machakos,5,Brian
+SO-10441,"December 05, 2025", Victor Onyango, Backpack ,Accessories,2,35.88,71.76,Debit Card, Naivasha,15,Peter
+SO-10442,12/18/2025,JOHN KAMAU,office chair,Furniture,6,135.95,815.7, CASH ,Nairobi ,5,Anne
+SO-10443,"August 21, 2025",lilian adhiambo,Office chair ,Furniture,3,104.18,199.93,Bank, Kisumu,,Mohamed
+SO-10444,04/05/2025,Faith Achieng ,Office chair , Furniture ,3,KES 115,346.14,bank transfer,MOMBASA,5,David
+SO-10445,02/01/2025,SAMUEL MAINA,Office Chair,Furniture,2,KES 137,273.76,mpesa,NAIROBI,10,David
+SO-10446,28-Mar-2025,ESTHER WAIRIMU,Bag,Accessories,6,$37.68,$226.08,Mpesa,,5,Anne
+SO-10447,14-May-2025,Lilian Adhiambo ,OFFICE CHAIR,Furniture,10,139.88,1398.8,card,KISUMU,0,Peter
+SO-10448,"May 28, 2025",MARY NJERI,headphones,Electronics,1,49.48,,BANK,nakuru,0,Lucy
+SO-10449,"May 04, 2025",Peter Kariuki,wireless mouse,Electronics,1,16.73,16.73,M pesa,eldoret,10,Peter
+SO-10450,13/09/2025,SAMUEL MAINA,Wireless  Mouse,Electronics,2,21.28,42.56,Debit Card,NAIROBI,5,Janet
+SO-10105,10-Jul-2025,Mercy Chebet, laptop,Electronics,4,777.89,3111.56,bank transfer,Nairobi,0,Anne
+SO-10238,11/17/2025, Mercy Chebet, smartphone,,,522.36,1567.08,Mpesa,Nairobi ,15,Brian
+SO-10067,29/09/2025,susan mutua, Notebook ,Stationery,4,2.73,10.92,Cash,kisumu,0,David
+SO-10213,"July 13, 2025",LILIAN ADHIAMBO,MOUSE,Electronics,1,18.9,18.9,M-Pesa,MACHAKOS,15,Peter
+SO-10027,13/35/2025,Samuel Maina,Cable,Accessories,3,5.5,16.5,bank transfer,Mombasa ,0,Mohamed
+SO-10126,02/07/2025,PETER KARIUKI,A4 paper,Stationery,3,,17.91,BANK,ELDORET,5,Lucy
+SO-10075,01-Apr-2025, Victor Onyango,A4 paper,Stationery,2,5.58,11.16,BANK,THIKA,0,Janet
+SO-10328,2025-12-26, Esther Wairimu, Filing Cabinet ,Furniture,8,152.69,"$1,221.52",,kisumu,5,Brian
+SO-10052,19-Aug-2025,Lilian Adhiambo,Desk,Furniture,6,192.33,1153.98,mpesa,Nakuru ,0,Brian
+SO-10152,20-Oct-2025,Brian Mwangi ,Office Chair,Furniture,4,111.57,446.28,BANK,Kisumu ,10,Janet
+SO-10192,"July 30, 2025",SUSAN MUTUA,HEADPHONES,Electronics,2,64.11,128.22, CASH , Nakuru,0,Janet
+SO-10028,, Kevin Omondi,Printer Paper,Stationery,10,7.14,71.4,cash, Nakuru,15,Peter
+SO-10180,"March 15, 2025",naomi wambui,Printer Paper, Stationery ,,KES 6,6.34,Cash,MACHAKOS,5,Peter
+SO-10239,2025-04-09, James Mbugua,MONITOR, Electronics ,2,156.67,313.34,Cash,THIKA,0%,David
+SO-10198,05/19/2025,,DESK,Furniture,2,197.07,394.14,cash,Nairobi ,0,Mohamed
+SO-10027,13/35/2025,Samuel Maina,Cable,Accessories,3,5.5,16.5,bank transfer,Mombasa ,0,Mohamed
+SO-10335,06-Feb-2025,SUSAN MUTUA,Head phones,Electronics,2,54.85,109.7,bank transfer,eldoret,5,Janet
+SO-10447,14-May-2025,Lilian Adhiambo ,OFFICE CHAIR,Furniture,10,139.88,1398.8,card,KISUMU,0,Peter
+SO-99991,,,Laptop,Electronics,,$850.00,,mpesa,Nairobi,0,Anne
+SO-99992,not available,Unknown,,,2,price missing,error,,,,
+SO-99993,2025-02-30,  mary njeri,keyboard,electronics,-3,28,-84, CASH ,nairobi,5%, lucy 
+SO-99994,31/12/2025,JOHN KAMAU,Laptop , Electronics ,1,KES 900,KES 900,M pesa, NAKURU ,10,David
